@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T18:40:45Z",
-  "total": 3145,
+  "generatedAt": "2026-11-29T19:00:21Z",
+  "total": 3156,
   "stats": {
-    "total": 3145,
-    "thisYear": 1697,
+    "total": 3156,
+    "thisYear": 1708,
     "agencies": 28,
     "countries": 29
   },
@@ -38,21 +38,21 @@
     ],
     [
       "2026",
-      1697
+      1708
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      566
+      567
     ],
     [
       "BfArM",
-      347
+      353
     ],
     [
       "Health Canada",
-      339
+      340
     ],
     [
       "AEMPS",
@@ -161,6 +161,136 @@
       "ifa": "Minoxidil (solucion/espuma cutanea de venta libre para la alopecia)",
       "atc": "Sin ATC",
       "enlace": "https://laegemiddelstyrelsen.dk/en/news/2026/over-the-counter-hair-loss-medicines-for-human-use-can-cause-a-range-of-serious-adverse-reactions-in-cats-and-dogs/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: Retiro de Benzocaine Crystalline Powder USP, Hydroquinone Crystalline Powder USP y Coal Tar Topical Solution USP de Xenex Laboratories por deficiencias en las Buenas Practicas de Fabricacion",
+      "producto": "Farmaco",
+      "ifa": "Benzocaina polvo cristalino USP; Hidroquinona polvo cristalino USP; Coal tar (alquitran de hulla) solucion topica USP (Xenex Laboratories Inc.)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/benzocaine-crystalline-powder-usp-hydroquinone-crystalline-powder-usp-and-coal-tar"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre IMMULITE 2000 IL2R de Siemens Healthcare Diagnostics Products Ltd. (ref. 52920/26)",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "IMMULITE 2000 IL2R (Siemens Healthcare Diagnostics Products Ltd.)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/08/2026/52920-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre NEXUS Aortic Arch Stent Graft System de Endospan Ltd. (ref. 53357/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "NEXUS Aortic Arch Stent Graft System (Endospan Ltd.)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/11/2026/53357-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Getinge Poladus 150 de MAQUET GmbH (ref. 31424/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Getinge Poladus 150 (MAQUET GmbH)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/02/2026/31424-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Fred (2) Anti-Fog Kit de Covidien llc (ref. 54063/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Fred (2) Anti-Fog Kit (Covidien llc)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/02/2026/54063-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Infinity Ammonia Reagent de Fisher Diagnostics, a division of Fisher Scientific Company, LLC (ref. 50308/26)",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Infinity Ammonia Reagent (Fisher Diagnostics, a division of Fisher Scientific Company, LLC)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/08/2026/50308-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre EEP-0 Verbindungsschlitten de FEHLING INSTRUMENTS GmbH (ref. 54544/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "EEP-0 Verbindungsschlitten (FEHLING INSTRUMENTS GmbH)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/06/2026/54544-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT: Retiro del mercado de nueve lotes de GOBBIFOL / PROPOFOL 10 mg/mL emulsion inyectable de GOBBI NOVAG S.A.",
+      "producto": "Farmaco",
+      "ifa": "Propofol (GOBBIFOL 10 mg/mL, emulsion inyectable, envase con 25 ampollas de 20 mL, Certificado N 50.390; GOBBI NOVAG S.A.)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/retiro-del-mercado-de-nueve-lotes-de-gobbifol"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Austria",
+      "agencia": "BASG",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "BASG: Retiro de lotes del principio activo Prednicarbato micronizado de Caesar & Loretz GmbH por desviacion en el parametro \"Sustancias relacionadas\"",
+      "producto": "Farmaco",
+      "ifa": "Prednicarbato micronizado (principio activo / materia prima; Caesar & Loretz GmbH)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.basg.gv.at/marktbeobachtung/amtliche-nachrichten/detail/prednicarbat-mikronisiert-wirkstoff"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "Irlanda",
+      "agencia": "HPRA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "HPRA: aspectos destacados de la reunion del Comite para la Evaluacion de Riesgos en Farmacovigilancia (PRAC) del 23 al 26 de noviembre de 2026",
+      "producto": "Farmaco",
+      "ifa": "Varios",
+      "atc": "Sin ATC",
+      "enlace": "https://www.hpra.ie/safety-information/safety-notices/article/prac-meeting-highlights-23-26-november-2026"
     },
     {
       "y": 2026,
@@ -694,6 +824,19 @@
       "ifa": "Rosiglitazona",
       "atc": "Sin ATC",
       "enlace": "https://www.argentina.gob.ar/noticias/anmat-suspendio-la-elaboracion-y-comercializacion-de-medicamentos-que-contienen"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-25",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: Retiro de producto - Valproato de Sodio Arrow 200 mg/mL, solucion oral - Laboratoire Arrow Generiques (MED26/B023)",
+      "producto": "Farmaco",
+      "ifa": "Valproato de sodio (Valproate de Sodium Arrow 200 mg/mL, solution buvable; Laboratoire Arrow Generiques)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/valproate-de-sodium-arrow-200-mg-ml-solution-buvable-laboratoire-arrow-generiques"
     },
     {
       "y": 2026,
