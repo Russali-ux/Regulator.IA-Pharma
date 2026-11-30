@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T19:00:21Z",
-  "total": 3156,
+  "generatedAt": "2026-11-30T23:55:48Z",
+  "total": 3174,
   "stats": {
-    "total": 3156,
-    "thisYear": 1708,
+    "total": 3174,
+    "thisYear": 1726,
     "agencies": 28,
     "countries": 29
   },
@@ -38,13 +38,13 @@
     ],
     [
       "2026",
-      1708
+      1726
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      567
+      571
     ],
     [
       "BfArM",
@@ -56,7 +56,7 @@
     ],
     [
       "AEMPS",
-      261
+      275
     ],
     [
       "MHRA",
@@ -84,6 +84,71 @@
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: Retiro de producto - Tornillo Idys Alif ZP 3 DTi (20 mm) de Clariance (rappel n. R2636439)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Tornillo de artrodesis vertebral Vis Idys Alif ZP 3 DTi (20 mm) (Clariance)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/vis-idys-alif-zp-3-dti-20-mm-clariance"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: Retiro de producto - Placas de reconstruccion de radio Recos (osteosintesis) de KLS Martin SE & Co. KG (rappel n. R2636014)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Placas de osteosintesis - placas de reconstruccion de radio Recos (KLS Martin SE & Co. KG)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/plaque-dosteosynthese-orthopedie-plaques-de-reconstruction-de-radius-recos-kls-martin-se-co-kg"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad sobre los automatas DxC 500 AU Clinical Chemistry Analyzers y DxC 500i Clinical Analyzer de Beckman Coulter (informacion n. R2635452)",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Automatas de quimica clinica DxC 500 AU Clinical Chemistry Analyzers y DxC 500i Clinical Analyzer (Beckman Coulter)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/automates-dxc-500-au-clinical-chemistry-analyzers-dxc-500i-clinical-analyzer-beckman-coulter-2"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: Retiro de producto - Sondas de intubacion endotraqueal de Zarys International Group (rappel n. R2635270)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Sonda de intubacion endotraqueal (Zarys International Group)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/sonde-dintubation-endotracheale-zarys-international-group-1"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Nota Informativa MUH (FV), 05/2026): posible riesgo de complicaciones neurologicas graves con sevoflurano en pacientes con ascendencia venezolana por linea materna",
+      "producto": "Farmaco",
+      "ifa": "Sevoflurano",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-un-posible-riesgo-de-complicaciones-neurologicas-graves-con-sevoflurano-en-pacientes-con-ascendencia-venezolana-por-linea-materna/"
+    },
     {
       "y": 2026,
       "fecha": "2026-11-27",
@@ -291,6 +356,175 @@
       "ifa": "Varios",
       "atc": "Sin ATC",
       "enlace": "https://www.hpra.ie/safety-information/safety-notices/article/prac-meeting-highlights-23-26-november-2026"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): ocrelizumab (Ocrevus) - dano hepatico inducido por farmacos",
+      "producto": "Farmaco",
+      "ifa": "Ocrelizumab (Ocrevus)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): baclofeno (uso intratecal) - sobredosis",
+      "producto": "Farmaco",
+      "ifa": "Baclofeno (uso intratecal)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): dexametasona - paniculitis y paralisis periodica tirotoxica",
+      "producto": "Farmaco",
+      "ifa": "Dexametasona",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): etoposido - precauciones con medicamentos administrados de manera concomitante",
+      "producto": "Farmaco",
+      "ifa": "Etoposido",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): ibuprofeno, ibuprofeno lisina e ibuprofeno/cafeina - reacciones cutaneas adversas graves y sindrome de conducto biliar faltante",
+      "producto": "Farmaco",
+      "ifa": "Ibuprofeno (no indicado para el tratamiento del conducto arterioso), ibuprofeno lisina, ibuprofeno/cafeina",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): imiquimod - penfigo",
+      "producto": "Farmaco",
+      "ifa": "Imiquimod",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): landiolol - uso en pacientes diabeticos e interaccion con medicamentos antidiabeticos",
+      "producto": "Farmaco",
+      "ifa": "Landiolol",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): mesalazina - disfuncion renal en neonatos",
+      "producto": "Farmaco",
+      "ifa": "Mesalazina",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): salbutamol - uso inadvertido de inhaladores vacios sin contador de dosis",
+      "producto": "Farmaco",
+      "ifa": "Salbutamol",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): rilpivirina (suspension inyectable de liberacion prolongada) - uso en lactancia",
+      "producto": "Farmaco",
+      "ifa": "Rilpivirina (suspension inyectable de liberacion prolongada)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): trastuzumab emtansina - uso en embarazo, trastorno corneal y reaccion anafilactica",
+      "producto": "Farmaco",
+      "ifa": "Trastuzumab emtansina",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): vacuna antigripal (Flucelvax) - convulsion febril",
+      "producto": "Farmaco",
+      "ifa": "Vacuna antigripal (virus gripe A H1N1 inactivado, virus gripe A H3N2 inactivado, antigeno de una cepa similar A B; Flucelvax)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-27",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "AEMPS (Boletin de Seguridad de Medicamentos de Uso Humano, octubre de 2026): vacuna antigripal pandemica (H5N1) viva nasal - uso en ninos menores de 12 meses y enfermedades concomitantes o cronicas",
+      "producto": "Farmaco",
+      "ifa": "Vacuna antigripal pandemica (H5N1) (viva, nasal)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/"
     },
     {
       "y": 2026,
