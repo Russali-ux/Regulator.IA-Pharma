@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T23:55:48Z",
-  "total": 3174,
+  "generatedAt": "2026-12-02T08:27:49Z",
+  "total": 3188,
   "stats": {
-    "total": 3174,
-    "thisYear": 1726,
+    "total": 3188,
+    "thisYear": 1740,
     "agencies": 28,
     "countries": 29
   },
@@ -38,25 +38,25 @@
     ],
     [
       "2026",
-      1726
+      1740
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      571
+      572
     ],
     [
       "BfArM",
-      353
+      355
     ],
     [
       "Health Canada",
-      340
+      342
     ],
     [
       "AEMPS",
-      275
+      276
     ],
     [
       "MHRA",
@@ -68,7 +68,7 @@
     ],
     [
       "TGA",
-      161
+      162
     ],
     [
       "FDA",
@@ -80,10 +80,49 @@
     ],
     [
       "INVIMA",
-      146
+      149
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad sobre las consolas automatizadas para asistencias ventriculares temporales Impella de Abiomed (informacion n. R2631727)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Consolas automatizadas Impella (Automated Impella Controller)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/consoles-automatisees-pour-assistances-ventriculaires-temporaires-impella-abiomed"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT (Disposicion N. 7640/2026): suspension del certificado de transito interjurisdiccional de productos medicos y productos para diagnostico de uso in vitro de la firma VIKINGO",
+      "producto": "Establecimiento",
+      "ifa": "VIKINGO (Cristian Martin Sanoner, Provincia de Santa Fe)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-suspendio-el-certificado-para-realizar-transito-interjurisdiccional-de-productos"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Australia",
+      "agencia": "TGA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "TGA: advertencia de seguridad para pacientes tratados con finasterida o dutasterida por posibles cambios del estado de animo y de la salud mental",
+      "producto": "Farmaco",
+      "ifa": "Finasterida, dutasterida (incluida la combinacion dutasterida/tamsulosina)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/safety-warning-people-taking-finasteride-or-dutasteride"
+    },
     {
       "y": 2026,
       "fecha": "2026-11-30",
@@ -148,6 +187,149 @@
       "ifa": "Sevoflurano",
       "atc": "Sin ATC",
       "enlace": "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-un-posible-riesgo-de-complicaciones-neurologicas-graves-con-sevoflurano-en-pacientes-con-ascendencia-venezolana-por-linea-materna/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Peru",
+      "agencia": "CENADIM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "CENADIM: Arabia Saudita (SFDA) notifica senal de seguridad de insuficiencia cardiaca asociada al uso de vemurafenib",
+      "producto": "Farmaco",
+      "ifa": "Vemurafenib",
+      "atc": "Sin ATC",
+      "enlace": "https://bvcenadim.digemid.minsa.gob.pe/index.php/noticias/586-arabia-saudita-senal-de-seguridad-de-vemurafenib-riesgo-de-insuficiencia-cardiaca"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA (Alerta 416-2026): producto fraudulento NEURAZENX comercializado sin registro sanitario",
+      "producto": "Farmaco",
+      "ifa": "NEURAZENX (acido alfa-lipoico, benfotiamina, L-carnitina, curcuma)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/neurazenx"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA (Alerta 415-2026): producto fraudulento NICOTINE DETOX comercializado sin registro sanitario",
+      "producto": "Farmaco",
+      "ifa": "NICOTINE DETOX",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/nicotine-detox"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA (Alerta 414-2026): producto fraudulento GLUCO-FLEX con registro sanitario inexistente",
+      "producto": "Farmaco",
+      "ifa": "GLUCO-FLEX (glucosamina, condroitina, MSM)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/producto-fraudulento-gluco-flex"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Recos Radius reconstruction plates de KLS Martin SE & Co. KG (ref. 54259/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Placas de reconstruccion de radio Recos",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/11/2026/54259-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre el monitor/desfibrilador LIFEPAK 35 de Physio-Control, Inc. (ref. 52524/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Monitor/desfibrilador LIFEPAK 35",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/10/2026/52524-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de varios parches y sistemas transdermicos de nicotina por resultados fuera de especificacion de valoracion e impurezas",
+      "producto": "Farmaco",
+      "ifa": "Nicotina (sistema y parche transdermico 21 mg/24 horas)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/various-nicotine-transdermal-patch-and-system-out-specification-assay-and-impurity"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de lotes de Marine Clean Collagen Lemon Lime de Genuine Health Inc. por posible materia extrana",
+      "producto": "Farmaco",
+      "ifa": "Colageno hidrolizado (Marine Clean Collagen Lemon Lime)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/marine-clean-collagen-lemon-lime-affected-lots-may-contain-foreign-matter"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "AEMPS (Nota Informativa ICM (CONT), 13/2026): retirada de todas las formulas magistrales esteriles elaboradas por una oficina de farmacia en Valencia",
+      "producto": "Farmaco",
+      "ifa": "Formulas magistrales esteriles (incluida betametasona 11,4 mg/2 ml suspension inyectable)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/la-aemps-retira-todas-las-formulas-magistrales-esteriles-elaboradas-por-una-oficina-de-farmacia-en-valencia/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Suiza",
+      "agencia": "SWISSMEDIC",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "Swissmedic (DHPC): medicamentos que contienen desogestrel y etonogestrel - riesgo de meningioma y medidas de minimizacion del riesgo",
+      "producto": "Farmaco",
+      "ifa": "Desogestrel, etonogestrel",
+      "atc": "Sin ATC",
+      "enlace": "https://www.swissmedic.ch/en/product-safety/medicines-safety-information/Sicherheitskommunikation---HPC/dhpc-desogestrel-und-etonogestrel-haltige-arzneimittel.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-29",
+      "pais": "Suiza",
+      "agencia": "SWISSMEDIC",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Swissmedic: retiro de los lotes NAD85701, NAC02702, NAC88601 y NAC93301 de Tavneos capsulas duras hasta nivel de comercio al detalle",
+      "producto": "Farmaco",
+      "ifa": "Avacopan (Tavneos, N. de autorizacion 66772)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.swissmedic.ch/en/product-safety/medicines-market-surveillance/batch-recalls-human-medicines/chargenrueckruf-tavneos-hartkapseln.html"
     },
     {
       "y": 2026,
