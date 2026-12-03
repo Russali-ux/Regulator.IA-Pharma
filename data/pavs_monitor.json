@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T08:27:49Z",
-  "total": 3188,
+  "generatedAt": "2026-12-03T13:06:13Z",
+  "total": 3209,
   "stats": {
-    "total": 3188,
-    "thisYear": 1740,
+    "total": 3209,
+    "thisYear": 1761,
     "agencies": 28,
-    "countries": 29
+    "countries": 30
   },
   "yearChart": [
     [
@@ -38,21 +38,21 @@
     ],
     [
       "2026",
-      1740
+      1761
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      572
+      576
     ],
     [
       "BfArM",
-      355
+      362
     ],
     [
       "Health Canada",
-      342
+      345
     ],
     [
       "AEMPS",
@@ -68,22 +68,191 @@
     ],
     [
       "TGA",
-      162
+      163
     ],
     [
       "FDA",
-      159
+      160
+    ],
+    [
+      "INVIMA",
+      150
     ],
     [
       "MFDS",
       149
-    ],
-    [
-      "INVIMA",
-      149
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad sobre el software NeuroWorks / SleepWorks 10.0.0 de los electroencefalografos de Natus Medical Inc. (informacion R2635271)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Logiciel NeuroWorks / SleepWorks 10.0.0 (EEG) - Natus Medical Inc.",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/eeg-electroencephalographe-logiciel-neuroworks-sleepworks-10-0-0-natus-medical-inc"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad sobre el reactivo de bioquimica TruCal PCT de DiaSys Diagnostic Systems (informacion R2634445)",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Reactivo TruCal PCT (procalcitonina) - DiaSys Diagnostic Systems",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-trucal-pct-diasys-diagnostic-systems"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: retiro de los tests rapidos de toxicologia DrugCheck+ THC, DrugCheck+ THC BSX y DrugCheck+5 de Biosynex (rappel R2636615)",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Tests rapidos DrugCheck+ THC, DrugCheck+ THC BSX, DrugCheck+5 - Biosynex",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/toxicologie-tests-rapides-drugcheck-thc-drugcheck-thc-bsx-drugcheck-5-biosynex"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT (Disposicion N 7722/2026): amplia la prohibicion de la sonda para succion marca BIOEQUIP a un nuevo lote por suciedad en el interior de la sonda",
+      "producto": "Dispositivo Medico",
+      "ifa": "Sonda para succion PM-201-13, lote 112/25, modelo SK32P, marca BIOEQUIP (BIOPLAS S.R.L.)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-amplia-la-prohibicion-de-una-sonda-para-succion-de-la-marca-bioequip"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANMAT (Disposicion N 7613/2026): prohibicion de los productos medicos de las marcas HANSHI y MAGNETIC TAPE por carecer de registro sanitario",
+      "producto": "Dispositivo Medico",
+      "ifa": "Todos los productos medicos de HANSHI SRL y Kinesiology Taping MAGNETIC TAPE (Magnetic Tape SLU, Espana)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-medicos-de-las-marcas-hanshi-y-magnetic-tape"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-02",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad sobre la central de vigilancia del sistema de vigilancia obstetrica Mosos CTG de Nexus Astraia B.V. (informacion n. R2635861)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Central de vigilancia / sistema de vigilancia obstetrica Mosos CTG - Nexus Astraia B.V.",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/centrale-de-surveillance-systeme-de-surveillance-obstetrique-mosos-ctg-nexus-astraia-b-v"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-02",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Cardiosave Intraaortic Balloon Pump de Datascope Corp., Interventional Products Division (ref. 51148/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Cardiosave Intraaortic Balloon Pump",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/12/2026/51148-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-02",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre el monitor/desfibrilador LIFEPAK 35 de Physio-Control, Inc (ref. 52523/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "LIFEPAK 35 monitor/defibrillator",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/10/2026/52523-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-02",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de ocho lotes de TEVA-5 ASA 400 mg tabletas por resultado de disolucion fuera de especificacion",
+      "producto": "Farmaco",
+      "ifa": "Mesalazina (TEVA-5 ASA 400 mg, DIN 02171929)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/teva-5-asa-400mg-tablets-out-specification-dissolution"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-02",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de lotes del Hemodialysis Blood Tubing Set de B. Braun Medical Inc. por riesgo de fuga de sangre en las uniones del tubo",
+      "producto": "Dispositivo Medico",
+      "ifa": "Hemodialysis Blood Tubing Set (modelos B3-4630M4705 y B3-3632M3705) - B. Braun Medical Inc.",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/hemodialysis-blood-tubing-set"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-02",
+      "pais": "Mexico",
+      "agencia": "COFEPRIS",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "COFEPRIS (Alerta Sanitaria 339): falsificacion de ASPIRINA PROTECT 100 mg y ASPIRINA 500 mg (acido acetilsalicilico) tabletas",
+      "producto": "Farmaco",
+      "ifa": "Acido acetilsalicilico (ASPIRINA PROTECT 100 mg, ASPIRINA 500 mg)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.gob.mx/cms/uploads/attachment/file/1119219/Alerta_Sanitaria_Aspirina_y_Aspirina_protect_02122026.pdf"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-02",
+      "pais": "Mexico",
+      "agencia": "COFEPRIS",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "COFEPRIS (Aviso de Riesgo): comercializacion ilegal de Biktarvy (bictegravir, emtricitabina, tenofovir alafenamida) 50 mg/200 mg/25 mg",
+      "producto": "Farmaco",
+      "ifa": "Bictegravir / emtricitabina / tenofovir alafenamida (Biktarvy)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.gob.mx/cms/uploads/attachment/file/1119218/Aviso_de_Riesgo_Biktarvy_02122026.pdf"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-02",
+      "pais": "EE.UU.",
+      "agencia": "FDA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "FDA: Merit Medical Systems retira del mercado el Surfacer Inside-Out Access Catheter System por posible separacion de la punta radiopaca del introductor",
+      "producto": "Dispositivo Medico",
+      "ifa": "Surfacer Inside-Out Access Catheter System (catalogo 600200/F) - Merit Medical Systems",
+      "atc": "Sin ATC",
+      "enlace": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-01",
@@ -122,6 +291,97 @@
       "ifa": "Finasterida, dutasterida (incluida la combinacion dutasterida/tamsulosina)",
       "atc": "Sin ATC",
       "enlace": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/safety-warning-people-taking-finasteride-or-dutasteride"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "INVIMA (Informe de Seguridad 168-2026): discrepancias en las concentraciones de especificidad de los ensayos Atellica CH Barbituricos (Brb y BrbC) de Siemens Healthcare",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Atellica CH Barbiturates (Brb) RS INVIMA 2018RD-0004862 y Atellica CH Barbituricos (BrbC) RS INVIMA 2026RD-0010207 - Siemens Healthcare S.A.S. (lotes 160195, 160426, 160276 y lotes futuros)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/atellica-ch-barbituricos-brb-atellica-ch-barbituricos-brbc"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro del lote 2A02B6006 de JAMP Senna por posible presencia de materia extrana de base silice",
+      "producto": "Producto de salud natural / Suplemento",
+      "ifa": "Senosidos A y B 8,6 mg (JAMP Senna, NPN 80009595) - JAMP Pharma Corporation",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-senna-affected-lot-may-contain-foreign-matter-silica-based"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Burette CMS Integrated valves de Zhuhai DR Medical Instruments Co., Ltd. (ref. 54068/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Burette CMS Integrated valves - Zhuhai DR Medical Instruments Co., Ltd.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/07/2026/54068-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre RIDA UNITY de R-Biopharm AG (ref. 53392/26)",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "RIDA UNITY - R-Biopharm AG",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/08/2026/53392-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Molnlycke Procedure Trays Containing GC Medica Suction Connecting Tube de Molnlycke Health Care AB (ref. 52981/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Molnlycke Procedure Trays con tubo de conexion de aspiracion GC Medica - Molnlycke Health Care AB (Molndal)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/07/2026/52981-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre corpuls3 de GS Elektromedizinische Geraete G. Stemple GmbH (ref. 55683/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "corpuls3 (monitor/desfibrilador) - GS Elektromedizinische Geraete G. Stemple GmbH",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/10/2026/55683-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-01",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Nizza, Cannes y Lyon de REBOTEC Rehabilitationsmittel GmbH (ref. 55564/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Nizza, Cannes, Lyon (ayudas para la vida diaria) - REBOTEC Rehabilitationsmittel GmbH",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/15/2026/55564-26_kundeninfo_de.html"
     },
     {
       "y": 2026,
@@ -317,6 +577,19 @@
       "ifa": "Desogestrel, etonogestrel",
       "atc": "Sin ATC",
       "enlace": "https://www.swissmedic.ch/en/product-safety/medicines-safety-information/Sicherheitskommunikation---HPC/dhpc-desogestrel-und-etonogestrel-haltige-arzneimittel.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-11-30",
+      "pais": "Australia",
+      "agencia": "TGA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "TGA: se extiende por seis meses la suspension del suministro de nuevos dispositivos Corpuls 3 y Corpuls 3T",
+      "producto": "Dispositivo Medico",
+      "ifa": "Corpuls 3 y Corpuls 3T (monitor/desfibrilador) - GS Elektromedizinische Geraete G. Stemple GmbH",
+      "atc": "Sin ATC",
+      "enlace": "https://www.tga.gov.au/news/safety-updates/corpuls-3-and-corpuls-3t-device-suspension-extended"
     },
     {
       "y": 2026,
