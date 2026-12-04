@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T13:06:13Z",
-  "total": 3209,
+  "generatedAt": "2026-12-04T19:35:58Z",
+  "total": 3220,
   "stats": {
-    "total": 3209,
-    "thisYear": 1761,
+    "total": 3220,
+    "thisYear": 1772,
     "agencies": 28,
     "countries": 30
   },
@@ -38,21 +38,21 @@
     ],
     [
       "2026",
-      1761
+      1772
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      576
+      578
     ],
     [
       "BfArM",
-      362
+      366
     ],
     [
       "Health Canada",
-      345
+      348
     ],
     [
       "AEMPS",
@@ -60,7 +60,7 @@
     ],
     [
       "MHRA",
-      239
+      240
     ],
     [
       "DIGEMID",
@@ -72,7 +72,7 @@
     ],
     [
       "FDA",
-      160
+      161
     ],
     [
       "INVIMA",
@@ -84,6 +84,32 @@
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: retiro del hilo guia Radiodyn SFC-400/7-018 de B. Braun / EPflex Feinwerktechnick (rappel R2633579)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Fil guide Radiodyn SFC-400/7-018 (hilo guia) - B. Braun / EPflex Feinwerktechnick GmbH",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/fil-guide-radiodyn-sfc-400-7-018-b-braun-epflex-feinwerktechnick-gmbh"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: retiro de los kits de sondas ureterales IMP y kits de nefrostomia IMP de BS Medical Tech Industry / EPflex (rappel R2632649)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Kits de sondes ureterales IMP y kits de nephrostomie IMP - BS Medical Tech Industry, EPflex Feinwerktechnick GmbH",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/kits-de-sondes-ureterales-imp-et-kits-de-nephrostomie-imp-bs-medical-tech-industry-epflex-feinwerktechnick-gmbh"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-03",
@@ -148,6 +174,123 @@
       "ifa": "Todos los productos medicos de HANSHI SRL y Kinesiology Taping MAGNETIC TAPE (Magnetic Tape SLU, Espana)",
       "atc": "Sin ATC",
       "enlace": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-medicos-de-las-marcas-hanshi-y-magnetic-tape"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre preservativos Richter Rubber Technology de Richter Rubber Technology Sdn Bhd (ref. 54023/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Kondome - Richter Rubber Technology (preservativos) - Richter Rubber Technology Sdn Bhd",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/05/2026/54023-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre campos y batas quirurgicas esteriles de Medline International France SAS (ref. 55780/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Sterile surgical drapes, sterile surgical gowns (campos y batas quirurgicas esteriles) - Medline International France SAS",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/12/2026/55780-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre TAiMA M2 de Dietz GmbH Reha-Produkte (ref. 55826/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "TAiMA M2 (ayudas para la vida diaria) - Dietz GmbH Reha-Produkte",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/15/2026/55826-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre diversos monitores de Shenzhen Mindray Bio-Medical Electronics (ref. 33149/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Verschiedene Monitore (diversos monitores de paciente) - Shenzhen Mindray Bio-Medical Electronics Co., Ltd",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/10/2026/33149-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de los ventiladores de cuidados intensivos Elisa 500/600/800 Canada por un error de software en la deteccion de desconexion",
+      "producto": "Dispositivo Medico",
+      "ifa": "Elisa Intensive care ventilator (Elisa 500, 600 y 800 Canada, version de software 2.80.0; AG-480520, AG-370620, AG-370840)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/elisa-intensive-care-ventilator"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de lotes de CEFALY Connected por una vulnerabilidad de ciberseguridad en la conexion Bluetooth",
+      "producto": "Dispositivo Medico",
+      "ifa": "CEFALY Connected (neuroestimulador para migrana, lotes 10804 y 10813, modelo 05425018850297)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/cefaly-connected"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro del Eufy Smart Sock por desprendimiento de la cubierta posterior del sensor",
+      "producto": "Dispositivo Medico",
+      "ifa": "Eufy Smart Sock (monitor para lactantes, modelo T8340)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/eufy-smart-sock"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "EE.UU.",
+      "agencia": "FDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "FDA Early Alert: Outset Medical emite una correccion de las consolas del sistema de hemodialisis Tablo por riesgo de infeccion del torrente sanguineo",
+      "producto": "Dispositivo Medico",
+      "ifa": "Consolas del sistema de hemodialisis Tablo (PN-0003000, PN-0006000, PN-0006001, PN-0007001) - Outset Medical",
+      "atc": "Sin ATC",
+      "enlace": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-03",
+      "pais": "Reino Unido",
+      "agencia": "MHRA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MHRA (DSI/2026/015): dejar de usar las jeringas precargadas Steriflush suministradas en kits de procedimiento y poner en cuarentena el stock restante",
+      "producto": "Dispositivo Medico",
+      "ifa": "Steriflush Syringes NaCl 0,9% y Steriflush Syringes with water (jeringas precargadas esteriles) - Sterisets Manufacturing S.A.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock"
     },
     {
       "y": 2026,
