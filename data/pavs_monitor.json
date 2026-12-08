@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T19:02:12Z",
-  "total": 3220,
+  "generatedAt": "2026-12-08T00:18:01Z",
+  "total": 3240,
   "stats": {
-    "total": 3220,
-    "thisYear": 1772,
+    "total": 3240,
+    "thisYear": 1792,
     "agencies": 28,
     "countries": 30
   },
@@ -38,21 +38,21 @@
     ],
     [
       "2026",
-      1772
+      1792
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      578
+      581
     ],
     [
       "BfArM",
-      366
+      367
     ],
     [
       "Health Canada",
-      348
+      350
     ],
     [
       "AEMPS",
@@ -60,7 +60,7 @@
     ],
     [
       "MHRA",
-      240
+      241
     ],
     [
       "DIGEMID",
@@ -76,7 +76,7 @@
     ],
     [
       "INVIMA",
-      150
+      154
     ],
     [
       "MFDS",
@@ -84,6 +84,162 @@
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad sobre los prolongadores PJR, LPR y LMPR de Wenzhou KLF Medical Plastics (informacion R2637253)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Prolongateurs PJR, LPR, LMPR (prolongadores de perfusion) - Wenzhou KLF Medical Plastics Co. Ltd",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/prolongateurs-pjr-lpr-lmpr-wenzhou-klf-medical-plastics-co-ltd"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad sobre los equipos de hemofiltracion PrisMax V3 Control Unit-Row y PrisMax V2 Row de Vantive (informacion R2636860)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Equipement d'hemofiltration PrisMax V3 Control Unit-Row, PrisMax V2 Row - Vantive (carta emitida por Baxter Healthcare SA)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/equipement-dhemofiltration-prismax-v3-control-unit-row-prismax-v2-row-vantive"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: levantamiento de la cuarentena de los campos operatorios y kits quirurgicos de M.E.D. Medical Products GmbH (informacion R2634816)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Champs operatoires et kits chirurgicaux (campos operatorios y kits quirurgicos) - M.E.D. Medical Products GmbH",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/champs-operatoires-et-kits-chirurgicaux-m-e-d-medical-products-gmbh"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Reino Unido",
+      "agencia": "MHRA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MHRA (EL(26)A/53): Class 4 Medicines Defect Notification de Dawa Limited por envases de Metronidazol 200 mg con el prospecto de 500 mg",
+      "producto": "Farmaco",
+      "ifa": "Metronidazol 200 mg comprimidos - Dawa Limited",
+      "atc": "Sin ATC",
+      "enlace": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Holanda",
+      "agencia": "CBG MEB",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "CBG MEB: Mounjaro (tirzepatida) puede influir en la eficacia de la pildora anticonceptiva y se recomienda un metodo adicional",
+      "producto": "Farmaco",
+      "ifa": "Tirzepatida (Mounjaro)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.cbg-meb.nl/actueel/nieuws/2026/12/07/let-op-mounjaro-kan-invloed-hebben-op-de-anticonceptiepil"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Japon",
+      "agencia": "PMDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "PMDA (Revisions of PRECAUTIONS): se anade sindrome coronario agudo acompanado de reaccion alergica a las reacciones adversas clinicamente significativas del midazolam inyectable",
+      "producto": "Farmaco",
+      "ifa": "Midazolam (inyectable)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.pmda.go.jp/english/safety/info-services/drugs/revision-of-precautions/0014.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Japon",
+      "agencia": "PMDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "PMDA (Revisions of PRECAUTIONS): se anade dermatitis de contacto a las reacciones adversas clinicamente significativas del tapinarof",
+      "producto": "Farmaco",
+      "ifa": "Tapinarof",
+      "atc": "Sin ATC",
+      "enlace": "https://www.pmda.go.jp/english/safety/info-services/drugs/revision-of-precautions/0014.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Japon",
+      "agencia": "PMDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "PMDA (Revisions of PRECAUTIONS): las enfermedades mitocondriales se incorporan como factor de riesgo de acidosis lactica y se recomienda no administrar metformina a estos pacientes",
+      "producto": "Farmaco",
+      "ifa": "Metformina clorhidrato y sus combinaciones (anagliptina/metformina, alogliptina benzoato/metformina, pioglitazona/metformina, vildagliptina/metformina)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.pmda.go.jp/english/safety/info-services/drugs/revision-of-precautions/0014.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Japon",
+      "agencia": "PMDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "PMDA (Revisions of PRECAUTIONS): se anaden sindrome de hipersensibilidad inducido por farmacos y rabdomiolisis/miopatia a las reacciones adversas de la leflunomida",
+      "producto": "Farmaco",
+      "ifa": "Leflunomida",
+      "atc": "Sin ATC",
+      "enlace": "https://www.pmda.go.jp/english/safety/info-services/drugs/revision-of-precautions/0014.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Japon",
+      "agencia": "PMDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "PMDA (Revisions of PRECAUTIONS): se anade sindrome coronario agudo acompanado de reaccion alergica a las reacciones adversas clinicamente significativas del oxaliplatino",
+      "producto": "Farmaco",
+      "ifa": "Oxaliplatino",
+      "atc": "Sin ATC",
+      "enlace": "https://www.pmda.go.jp/english/safety/info-services/drugs/revision-of-precautions/0014.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Japon",
+      "agencia": "PMDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "PMDA (Revisions of PRECAUTIONS): se anade purpura trombocitopenica trombotica a las precauciones y reacciones adversas de la terbinafina oral",
+      "producto": "Farmaco",
+      "ifa": "Terbinafina clorhidrato (forma farmaceutica oral)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.pmda.go.jp/english/safety/info-services/drugs/revision-of-precautions/0014.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-06",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT: inmovilizacion y prohibicion de uso del lote P-16618 de FENTANILO LARJAN de VEINFAR I.C.S.A. por presunto desvio de calidad",
+      "producto": "Farmaco",
+      "ifa": "FENTANILO LARJAN / fentanilo (citrato) 50 ug/ml solucion inyectable, Certificado N 53.660, lote P-16618 (vto. 07/2028) - VEINFAR I.C.S.A.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/inmovilizacion-de-un-lote-de-fentanilo-larjan-de-la-firma-veinfar-icsa"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-04",
@@ -109,6 +265,110 @@
       "ifa": "Kits de sondes ureterales IMP y kits de nephrostomie IMP - BS Medical Tech Industry, EPflex Feinwerktechnick GmbH",
       "atc": "Sin ATC",
       "enlace": "https://ansm.sante.fr/informations-de-securite/kits-de-sondes-ureterales-imp-et-kits-de-nephrostomie-imp-bs-medical-tech-industry-epflex-feinwerktechnick-gmbh"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA (Alerta 419-2026): producto fraudulento HEKA MAX QUEMADOR DE GRASA comercializado como suplemento dietario",
+      "producto": "Farmaco",
+      "ifa": "HEKA MAX QUEMADOR DE GRASA (capsulas; mezcla de extractos vegetales, fibras, algas, termogenicos y adaptogenos)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/heka-max-quemador-de-grasa"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA (Alerta 418-2026): producto fraudulento VIL VISIONBIOTIC con un registro homeopatico inexistente",
+      "producto": "Farmaco",
+      "ifa": "VIL VISIONBIOTIC capsulas (Lactobacillus plantarum, Bifidobacterium longum R0175, Bifidobacterium breve)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/producto-fraudulento-vil-visionbiotic"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "INVIMA (Alerta 417-2026): producto defectuoso StatStrip Xpress Ket - Test Strips por fallas en el control de calidad",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "StatStrip Xpress Ket - Test Strips (tiras reactivas para cetonas), RS INVIMA 2024RD-0008521, lote 2224344249 - Annar Diagnostica Import S.A.S. / Nova Biomedical Corporation",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/statstrip-xpress-ket-test-strips"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "INVIMA (Informe de Seguridad 169-2026): depositos en la sonda del brazo de muestras B del Automated Blood Coagulation Analyzer CN Series",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Automated Blood Coagulation Analyzer CN Series (analizador automatizado de coagulacion sanguinea), RS INVIMA 2026DM-0032289 - Sysmex Colombia S.A.S.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/automated-blood-coagulation-analyzer-cn-series"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre las curetas ginecologicas reutilizables de Aesculap AG (ref. 56250/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Reusable gynecological curettes (curetas ginecologicas reutilizables) - Aesculap AG",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/06/2026/56250-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de los ComposiTCP Double Loaded Suture Anchors por sospecha de bordes afilados en el destornillador",
+      "producto": "Dispositivo Medico",
+      "ifa": "ComposiTCP Double Loaded Suture Anchors (anclajes de sutura para reparacion del manguito rotador) - S.B.M. SAS / Zimmer Biomet Canada",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de todos los lotes vigentes de Medline SparkleFresh Denture Adhesive Cream por posible contaminacion microbiana",
+      "producto": "Dispositivo Medico",
+      "ifa": "Medline SparkleFresh Denture Adhesive Cream (crema adhesiva para protesis dentales, MDS136408, todos los lotes no vencidos) - Medline Industries LP",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANMAT advierte nuevamente sobre BOTOX falsificado: circulan unidades del lote 66459GB11 con la etiqueta Allercan en lugar de Allergan",
+      "producto": "Farmaco",
+      "ifa": "BOTOX / onabotulinumtoxina A 100 unidades Allergan, lote 66459GB11 (05/2029), Certificado N 40.974 - titular ABBVIE S.A.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-advierte-nuevamente-sobre-botoxr-falsificado"
     },
     {
       "y": 2026,
