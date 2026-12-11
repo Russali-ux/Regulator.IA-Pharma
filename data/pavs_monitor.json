@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T01:16:33Z",
-  "total": 3240,
+  "generatedAt": "2026-12-11T04:06:35Z",
+  "total": 3278,
   "stats": {
-    "total": 3240,
-    "thisYear": 1792,
+    "total": 3278,
+    "thisYear": 1830,
     "agencies": 28,
     "countries": 30
   },
@@ -38,21 +38,21 @@
     ],
     [
       "2026",
-      1792
+      1830
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      581
+      586
     ],
     [
       "BfArM",
-      367
+      377
     ],
     [
       "Health Canada",
-      350
+      357
     ],
     [
       "AEMPS",
@@ -60,11 +60,11 @@
     ],
     [
       "MHRA",
-      241
+      243
     ],
     [
       "DIGEMID",
-      195
+      199
     ],
     [
       "TGA",
@@ -72,18 +72,395 @@
     ],
     [
       "FDA",
-      161
+      162
     ],
     [
       "INVIMA",
-      154
+      156
     ],
     [
       "MFDS",
-      149
+      151
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: rappel R2637277 de las asas electroquirurgicas reutilizables de Olympus",
+      "producto": "Dispositivo Medico",
+      "ifa": "Anses electrochirurgicales reutilisables (asas electroquirurgicas reutilizables) - Olympus",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/anses-electrochirurgicales-reutilisables-olympus"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad R2635642 sobre la consola de contrapulsacion intraaortica Cardiosave Hybrid de Getinge",
+      "producto": "Dispositivo Medico",
+      "ifa": "Console de contre-pulsion intra-aortique Cardiosave Hybrid - Getinge (Datascope)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/console-de-contre-pulsion-intra-aortique-cardiosave-hybrid-getinge"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANMAT (Disposicion 7778/2026): prohibicion de productos comercializados como quemadores de grasa sin datos de identificacion",
+      "producto": "Farmaco",
+      "ifa": "QUEMADOR NATURAL, QUEMADOR DE GRASA y QUEMADOR GYM, y todo producto publicitado u ofrecido como quemador de grasa o formula similar sin numero de lote, fecha de vencimiento, datos de registro o identificacion del elaborador",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-comercializados-como-quemadores-de-grasa-sin-datos-de"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT (Disposicion 7779/26): recupero del mercado de todos los lotes de diez productos del Laboratorio Trifarma S.R.L.",
+      "producto": "Farmaco",
+      "ifa": "Vaselina Solida, Pomada de Oxido de Cinc Compuesta (Pasta Lassar), Acido Borico, Oleo Calcareo, Cloruro de Magnesio, Agua Oxigenada 10 volumenes, Diadermina, Bicarbonato de Sodio, Vaselina Liquida y Solucion Lugol - LABORATORIO TRIFARMA S.R.L.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-ordena-el-recupero-de-distintos-productos-del-laboratorio-trifarma"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT (Disposicion 7777/26): prohibicion a Drogueria Galbro S.A. de realizar transito interjurisdiccional de productos medicos",
+      "producto": "Establecimiento",
+      "ifa": "DROGUERIA GALBRO S.A. (Villa Lynch, provincia de Buenos Aires)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-prohibe-drogueria-galbro-realizar-transito-interjurisdiccional-de-productos-medicos"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad R2635864 y recordatorio de buenas practicas sobre el programador del medico modelo A810 de las bombas implantables SynchroMed II y SynchroMed III de Medtronic",
+      "producto": "Dispositivo Medico",
+      "ifa": "Pompe implantable - Programmateur medecin modele A810 para bombas implantables SynchroMed II y SynchroMed III - Medtronic France",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/pompe-implantable-programmateur-medecin-modele-a810-pour-pompe-implantable-synchromed-ii-et-synchromed-iii-medtronic-france-rappel-de-bonnes-pratiques"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad R2630097 sobre el monitor desfibrilador Corpuls3 de GS Elektromedizinische Gerate G. Stemple",
+      "producto": "Dispositivo Medico",
+      "ifa": "Moniteur defibrillateur Corpuls3 - GS Elektromedizinische Gerate G. Stemple GmbH (Corpuls)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/moniteur-defibrillateur-corpuls3-gs-elektromedizinische-gerate-g-stemple-gmbh-corpuls"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Rocket Seldinger Chest Drainage Set, 12 GF de Rocket Medical plc (ref. 54598/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Rocket Seldinger Chest Drainage Set, 12 GF - Rocket Medical plc",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/07/2026/54598-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre BVI blade in procedure pack Q01811 and Q08415 de ArcRoyal Ltd. (ref. 52982/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "BVI blade in procedure pack Q01811 and Q08415 - ArcRoyal Ltd.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/13/2026/52982-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre MAGNUSSON LOCKING SYSTEM Puncture/Exchange S. de Urotech GmbH (ref. 56545/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "MAGNUSSON LOCKING SYSTEM Puncture/Exchange S. - Urotech GmbH",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/07/2026/56545-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Pre-loaded Stent Set with straight stent ShortTrack de Medi-Globe GmbH (ref. 55536/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Pre-loaded Stent Set with straight stent ShortTrack - Medi-Globe GmbH",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/11/2026/55536-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de los sistemas Discovery NM 530c, Discovery NM/CT 570c y MyoSPECT/MyoSPECT ES de GE por posible rotacion no intencionada del detector",
+      "producto": "Dispositivo Medico",
+      "ifa": "Discovery NM 530c, Discovery NM/CT 570c y MyoSPECT / MyoSPECT ES (sistemas de medicina nuclear) - GE Medical Systems Israel, Functional Imaging",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/discoverytm-nm-530c-discoverytm-nmct-570c-and-myospectmyospect-es-systems"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de equipos de administracion por gravedad no dedicados IV de ICU Medical por camara de goteo incorrecta",
+      "producto": "Dispositivo Medico",
+      "ifa": "ICU Medical IV Non-Dedicated Gravity Administration Sets - ICU Medical Inc.",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/icu-medical-iv-non-dedicated-gravity-administration-sets"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro del Infinity Acute Care System (IACS) Monitoring Solution de Draeger por agotamiento acelerado de la bateria en monitores M540",
+      "producto": "Dispositivo Medico",
+      "ifa": "Infinity Acute Care System (IACS) Monitoring Solution, monitores M540 con placa principal rRv 23 - Draeger Medical Systems",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/infinity-acute-care-system-iacs-monitoring-solution"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de un lote de los Level 1 Normothermic I.V. Fluid Administration Sets de ICU Medical por mayor probabilidad de fuga",
+      "producto": "Dispositivo Medico",
+      "ifa": "Level 1 Normothermic I.V. Fluid Administration Sets - ICU Medical, Inc.",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/level-1-normothermic-iv-fluid-administration-sets"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Reino Unido",
+      "agencia": "MHRA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "MHRA (DSI/2026/017): no utilizar fajas o cinturones abdominales calentados o congelados para el colico del lactante por riesgo de quemaduras graves",
+      "producto": "Dispositivo Medico",
+      "ifa": "Fajas / cinturones abdominales calentados o congelados (heated or frozen tummy belts) para el colico del lactante",
+      "atc": "Sin ATC",
+      "enlace": "https://www.gov.uk/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "INVIMA (Informe de Seguridad 170-2026): falla intermitente de desplazamiento en el sistema de radiografia movil Philips Radiography 7000 M",
+      "producto": "Dispositivo Medico",
+      "ifa": "Sistemas de rayos X convencional movil Philips, modelo Radiography 7000 M (712010), RS INVIMA 2019EBC-0002368-R1 - Philips Colombiana S.A.S.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/sistemas-de-rayos-x-convencional-movil-philips-sistemas-de-rayos-x-convencional-movil"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "INVIMA (Alerta 420-2026): retiro de los lotes 2507149 y 2509001 del obturador de cateter de hemodialisis Citra-Lock 4 %",
+      "producto": "Dispositivo Medico",
+      "ifa": "Catheter Lock Solution Citra-Lock 4 %, 30 % y 46,7 % (solucion de bloqueo de cateter), referencia 3593S2, lotes 2507149 y 2509001, RS INVIMA 2020DM-0022404 - GLS Health & Biotechnology S.A. / Sterisets Manufacturing S.A.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/obturador-de-cateter-de-hemodialisis-citralock-catheter-lock-solution-citra-lock-4"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion de seguridad R2636857 sobre el hemodializador VersiHD with GuideMe de NxStage Medical",
+      "producto": "Dispositivo Medico",
+      "ifa": "Hemodialyseur VersiHD with GuideMe - NxStage Medical, Inc.",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/hemodialyseur-versihd-with-guideme-nxstage-medical-inc"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre PRISMAX V3 y PrisMax V2 de Baxter Healthcare S. (Opfikon) (ref. 55490/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "PRISMAX V3 y PrisMax V2 - Baxter Healthcare S. (Opfikon)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/07/2026/55490-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Portex Endotracheal Tubes de ICU Medical Inc. (ref. 56007/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Portex Endotracheal Tubes - ICU Medical Inc.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/12/2026/56007-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Warrior Lite Base Unit de Quality in Flow (QinFlow) Ltd. (ref. 53171/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Warrior Lite Base Unit - Quality in Flow (QinFlow) Ltd.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/07/2026/53171-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de desfibriladores implantables y resincronizadores Acticor 7 y Rivacor 3/5/7 de Biotronik por agotamiento prematuro de la bateria",
+      "producto": "Dispositivo Medico",
+      "ifa": "Acticor 7 y Rivacor 3/5/7 ICD y CRT-D - Biotronik SE & Co. KG",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/acticor-7-and-rivacor-357-icds-and-crt-ds"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de ventiladores Hamilton-C6 por modulo de soplador con vida util menor a la prevista",
+      "producto": "Dispositivo Medico",
+      "ifa": "Ventilador Hamilton-C6 - Hamilton Medical AG",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/hamilton-medical-ag-ventilator-hamilton-c6"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: correccion urgente de los sistemas PRISMAX de Vantive por pantalla tactil sin respuesta y alarmas de la balanza",
+      "producto": "Dispositivo Medico",
+      "ifa": "Sistemas PRISMAX - Vantive Health GmbH",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/vantive-prismax-systems"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Reino Unido",
+      "agencia": "MHRA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "MHRA (DSI/2026/016): uso seguro de las bombas de insulina y medidas para prevenir la sobre e infra-infusion de insulina",
+      "producto": "Dispositivo Medico",
+      "ifa": "Bombas de insulina (todas las marcas y modelos)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: retiro voluntario (자진회수) de lotes de 드림아이알지피 (폴리헥사메틸렌비구아니드염산염 액 20%) de 주식회사 케이앤제이씨",
+      "producto": "Dispositivo Medico",
+      "ifa": "드림아이알지피 (Dream Eye RGP) - solucion para el cuidado de lentes de contacto con polihexametilen biguanida clorhidrato al 20% - 주식회사 케이앤제이씨",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200900384"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Suiza",
+      "agencia": "SWISSMEDIC",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "Swissmedic (DHPC): errores en la informacion para profesionales de Vidaza (azacitidina) en el apartado de Posologia/Administracion y otros apartados",
+      "producto": "Farmaco",
+      "ifa": "Vidaza, liofilizado para suspension inyectable (azacitidinum), N° de autorizacion 57380, lotes 3C463E, 4A486C y 6B506E - Bristol-Myers Squibb SA",
+      "atc": "Sin ATC",
+      "enlace": "https://www.swissmedic.ch/en/product-safety/pharmacovigilance/dhpc/dhpc-vidaza-azacitidinum.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-08",
+      "pais": "Suiza",
+      "agencia": "SWISSMEDIC",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "Swissmedic (DHPC): errores relevantes para la seguridad en la informacion para profesionales de Azacitidin Stada (azacitidina)",
+      "producto": "Farmaco",
+      "ifa": "Azacitidin Stada, polvo para suspension inyectable (azacitidinum), N° de autorizacion 69238 - Spirig HealthCare AG",
+      "atc": "Sin ATC",
+      "enlace": "https://www.swissmedic.ch/en/product-safety/pharmacovigilance/dhpc/dhpc-azacitidin-stada-azacitidinum.html"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-07",
@@ -229,6 +606,71 @@
     },
     {
       "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Coil Deformation Within the Snare Tube in Reusable Devices de Olympus Medical Systems Corp. (ref. 55883/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Coil Deformation Within the Snare Tube in Reusable Devices - Olympus Medical Systems Corp.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/10/2026/55883-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Central Monitoring System (BeneVision / HYPERVISOR X) de Shenzhen Mindray Bio-Medical Electronics Co. Ltd (ref. 54464/25)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Central Monitoring System (BeneVision / HYPERVISOR X) - Shenzhen Mindray Bio-Medical Electronics Co. Ltd",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/10/2026/54464-25_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Custom Procedure Trays containing BD Connecta Stopcock de ArcRoyal Ltd. (ref. 53574/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Custom Procedure Trays containing BD Connecta Stopcock - ArcRoyal Ltd.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/07/2026/53574-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "EEUU",
+      "agencia": "FDA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "FDA: Datascope/Getinge actualiza las instrucciones de uso de las bombas de balon intraaortico Cardiosave Hybrid y Cardiosave Rescue por un fallo de software de la version D.03",
+      "producto": "Dispositivo Medico",
+      "ifa": "Cardiosave Hybrid IABP y Cardiosave Rescue IABP (bombas de balon intraaortico) - Datascope Corp. / Getinge",
+      "atc": "Sin ATC",
+      "enlace": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-07",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: retiro voluntario (자진회수) de lotes de 크린워시액 (염화나트륨) de 주식회사 케이앤제이씨",
+      "producto": "Dispositivo Medico",
+      "ifa": "크린워시액 (Clean Wash) - solucion de cloruro de sodio para el cuidado de lentes de contacto - 주식회사 케이앤제이씨",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400693"
+    },
+    {
+      "y": 2026,
       "fecha": "2026-12-06",
       "pais": "Argentina",
       "agencia": "ANMAT",
@@ -369,6 +811,58 @@
       "ifa": "BOTOX / onabotulinumtoxina A 100 unidades Allergan, lote 66459GB11 (05/2029), Certificado N 40.974 - titular ABBVIE S.A.",
       "atc": "Sin ATC",
       "enlace": "https://www.argentina.gob.ar/noticias/anmat-advierte-nuevamente-sobre-botoxr-falsificado"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ALERTA DIGEMID N° 143-2026: retiro del mercado del lote 250826 de GLUCONATO DE CALCIO 10 % solucion inyectable por resultado critico de control de calidad",
+      "producto": "Farmaco",
+      "ifa": "Gluconato de calcio 10 % solucion inyectable, caja x 10 ampollas x 10 mL, lote 250826, RS EE-14105, fabricante Guizhou Tiandi Pharmaceutical Co., Ltd. (China), titular Drogueria Corporacion Farmasalud E.I.R.L.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/alerta-digemid-n143-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ALERTA DIGEMID N° 144-2026: comercializacion ilegal por paginas web de productos farmaceuticos con retatrutida sin registro sanitario",
+      "producto": "Farmaco",
+      "ifa": "Retatrutide ZPHC 40 mg y Retatrutide 10 mg, 15 mg y 20 mg, comercializados por BioPeptidex - Bipeptide.net, Peptidos Peru Labs, Pureza Labs Peru y Vitafit Pharma",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/alerta-digemid-n144-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ALERTA DIGEMID N° 145-2026: comercializacion ilegal por pagina web del producto Glicinato de Magnesio polvo instantaneo 200 g sin registro sanitario",
+      "producto": "Farmaco",
+      "ifa": "Glicinato de Magnesio polvo instantaneo 200 g, comercializado por NOVOAMERICA S.A.C. (RUC 20491870762)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/alerta-digemid-n145-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-04",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ALERTA DIGEMID N° 146-2026: productos farmaceuticos falsificados incautados en acciones de control y vigilancia sanitaria en Amazonas",
+      "producto": "Farmaco",
+      "ifa": "Ketaxal 10 mg tableta (lote 2111935), Miofedrol Relax Plus NF comprimido recubierto (lote 20248554), Panadol Antigripal NF (lote 378W), Gravol, Dolocordalan y Cluvax",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/alerta-digemid-n146-2026/"
     },
     {
       "y": 2026,
