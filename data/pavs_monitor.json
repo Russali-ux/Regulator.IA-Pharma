@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T04:06:35Z",
-  "total": 3278,
+  "generatedAt": "2026-12-12T03:58:53Z",
+  "total": 3296,
   "stats": {
-    "total": 3278,
-    "thisYear": 1830,
+    "total": 3296,
+    "thisYear": 1848,
     "agencies": 28,
     "countries": 30
   },
@@ -38,21 +38,21 @@
     ],
     [
       "2026",
-      1830
+      1848
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      586
+      590
     ],
     [
       "BfArM",
-      377
+      379
     ],
     [
       "Health Canada",
-      357
+      360
     ],
     [
       "AEMPS",
@@ -64,7 +64,7 @@
     ],
     [
       "DIGEMID",
-      199
+      201
     ],
     [
       "TGA",
@@ -76,7 +76,7 @@
     ],
     [
       "INVIMA",
-      156
+      159
     ],
     [
       "MFDS",
@@ -84,6 +84,149 @@
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ALERTA DIGEMID N° 147-2026: lamotrigina, riesgos de linfohistiocitosis hemofagocitica y reacciones de fotosensibilidad",
+      "producto": "Farmaco",
+      "ifa": "Lamotrigina",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/alerta-digemid-n147-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "seguridad",
+      "tipoLabel": "Modificacion RS",
+      "titulo": "MODIFICACIONES N° 20 - 2026: informes de seguridad para los productos farmaceuticos que contienen LAMOTRIGINA",
+      "producto": "Farmaco",
+      "ifa": "Lamotrigina",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/modificaciones-n-20-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "INVIMA (Informe de Seguridad 171-2026): riesgo de insuficiencia cardiaca asociado a cabozantinib",
+      "producto": "Farmaco",
+      "ifa": "Cabozantinib",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/riesgo-de-insuficiencia-cardiaca-asociado-a-cabozantinib"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT (Disposicion 7726/2026): baja de las habilitaciones de 95 establecimientos de productos medicos por certificados vencidos",
+      "producto": "Establecimiento",
+      "ifa": "95 establecimientos de transito interjurisdiccional de productos medicos y productos para diagnostico de uso in vitro",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-dispuso-la-baja-de-habilitaciones-de-95-establecimientos-de-productos-medicos-por"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de asas electroquirurgicas reutilizables y alambres de asa (Reusable Electrosurgical Snares; Snare Wires)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Asas electroquirurgicas reutilizables y alambres de asa (Reusable Electrosurgical Snares; Snare Wires)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/reusable-electrosurgical-snares-snare-wires"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Nexus KIS Medikationsmodul de NEXUS / CMC GmbH (ref. 54286/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Nexus KIS Medikationsmodul (modulo de medicacion del sistema de informacion hospitalaria)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/09/2026/54286-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: rappel de botellas de Oxigeno Medicinal Air Liquide Sante France 200 bar, gamas Oyan y Oyan smart",
+      "producto": "Farmaco",
+      "ifa": "Oxigeno medicinal (gas para inhalacion, botella 200 bar)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/oxygene-medicinal-air-liquide-sante-france-200-bar-gaz-pour-inhalation-en-bouteille-air-liquide-sante-france"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM (informacion R2636017): separador de celulas y plasma Spectra Optia Apheresis System de Terumo BCT Inc.",
+      "producto": "Dispositivo Medico",
+      "ifa": "Spectra Optia Apheresis System (separador de celulas y plasma)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/separateur-de-cellules-et-de-plasma-spectra-optia-apheresis-system-terumo-bct-inc"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM (informacion R2637267): sistema de contrapulsacion por balon intraaortico Arrow AC3 Optimus de Teleflex",
+      "producto": "Dispositivo Medico",
+      "ifa": "Arrow AC3 Optimus (sistema de contrapulsacion por balon intraaortico)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/systeme-de-contre-pulsion-par-ballonnet-intra-aortique-arrow-ac3-optimus-teleflex"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM (informacion R2636983): monitor desfibrilador Corpuls3 de GS Elektromedizinische Gerate G. Stemple GmbH",
+      "producto": "Dispositivo Medico",
+      "ifa": "Corpuls3 (monitor desfibrilador)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/moniteur-defibrillateur-corpuls3-gs-elektromedizinische-gerate-g-stemple-gmbh-corpuls-1"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-11",
+      "pais": "Austria",
+      "agencia": "BASG",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "BASG: Ruckruf de lotes de Lenalidomid Accord capsulas duras 5, 7,5, 10, 20 y 25 mg por posible contaminacion microbiana",
+      "producto": "Farmaco",
+      "ifa": "Lenalidomida (Lenalidomid Accord capsulas duras 5, 7,5, 10, 20 y 25 mg)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.basg.gv.at/marktbeobachtung/amtliche-nachrichten/detail/lenalidomid-accord-hartkapseln"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-10",
@@ -148,6 +291,84 @@
       "ifa": "DROGUERIA GALBRO S.A. (Villa Lynch, provincia de Buenos Aires)",
       "atc": "Sin ATC",
       "enlace": "https://www.argentina.gob.ar/noticias/anmat-prohibe-drogueria-galbro-realizar-transito-interjurisdiccional-de-productos-medicos"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "INVIMA (Alerta 422-2026): cable de desfibrilacion SelectSecure MRI SureScan de Medtronic, producto defectuoso en seguimiento",
+      "producto": "Dispositivo Medico",
+      "ifa": "Cable de desfibrilacion SelectSecure MRI SureScan / electrodos OmniaSecure MRI SureScan modelo 3930M",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/cable-de-desfibrilacion"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "INVIMA (Alerta 421-2026): CAGE CERVICALE ACIFBOX & ACIFBOXSE y sistema de osteosintesis VEOS, producto defectuoso",
+      "producto": "Dispositivo Medico",
+      "ifa": "CAGE CERVICALE ACIFBOX & ACIFBOXSE / Sistema VEOS - implante de columna e instrumentos quirurgicos",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/cage-cervicale-acifbox-acifboxse-cage-cervicale-acifbox-acifboxse-pre-remplie-osteosynthese-par-vis-tulipes-poly-ou-mono"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT: inmovilizacion y prohibicion de uso del lote X244 de OPTIRAY 320 (ioversol) de Laboratorio Temis Lostalo S.A.",
+      "producto": "Farmaco",
+      "ifa": "Ioversol (OPTIRAY 320, 678 mg/ml, inyectable para perfusion)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/inmovilizacion-de-un-lote-de-optiray-320-de-la-firma-laboratorio-temis-lostalo-sa"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de los tomografos CT Scanner Aquilion Serve y Aquilion Serve SP por desplazamiento del numero CT",
+      "producto": "Dispositivo Medico",
+      "ifa": "Tomografo computado Aquilion Serve (TSX-307A) y Aquilion Serve SP (TSX-307B/2S)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/ct-scanner-aquilion-serve-and-aquilion-serve-sp"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro del test Icon 25 hCG Urine/Serum de Beckman Coulter por aumento de resultados falsos positivos",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Icon 25 hCG Urine/Serum (gonadotropina corionica humana), catalogo 43025",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/icon-25-hcg-urineserum"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Deaflux Breathing Circuit / Manual Breathing Unit de Deas srl (ref. 56257/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Deaflux Breathing Circuit / Manual Breathing Unit (circuito respiratorio y unidad de ventilacion manual)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/12/2026/56257-26_kundeninfo_de.html"
     },
     {
       "y": 2026,
@@ -317,6 +538,19 @@
       "ifa": "Catheter Lock Solution Citra-Lock 4 %, 30 % y 46,7 % (solucion de bloqueo de cateter), referencia 3593S2, lotes 2507149 y 2509001, RS INVIMA 2020DM-0022404 - GLS Health & Biotechnology S.A. / Sterisets Manufacturing S.A.",
       "atc": "Sin ATC",
       "enlace": "https://www.invima.gov.co/alertas-sanitarias/obturador-de-cateter-de-hemodialisis-citralock-catheter-lock-solution-citra-lock-4"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Suiza",
+      "agencia": "SWISSMEDIC",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Swissmedic (DHPC): error en el GTIN y en el codigo Data-Matrix del lote 167AJC de Aripiprazol Spirig HC 5 mg comprimidos",
+      "producto": "Farmaco",
+      "ifa": "Aripiprazol (Aripiprazol Spirig HC 5 mg, comprimidos; N° de autorizacion 65456)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.swissmedic.ch/en/product-safety/pharmacovigilance/dhpc/dhpc-aripiprazol-spirig-hc-5-mg.html"
     },
     {
       "y": 2026,
