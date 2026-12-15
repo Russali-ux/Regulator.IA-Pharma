@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T02:20:36Z",
-  "total": 3296,
+  "generatedAt": "2026-12-15T08:14:23Z",
+  "total": 3299,
   "stats": {
-    "total": 3296,
-    "thisYear": 1848,
+    "total": 3299,
+    "thisYear": 1851,
     "agencies": 28,
     "countries": 30
   },
@@ -38,13 +38,13 @@
     ],
     [
       "2026",
-      1848
+      1851
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      590
+      591
     ],
     [
       "BfArM",
@@ -60,7 +60,7 @@
     ],
     [
       "MHRA",
-      243
+      244
     ],
     [
       "DIGEMID",
@@ -84,6 +84,45 @@
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM (informacion R2611330): automata de bacteriologia Urised 3 Pro de 77 Elektronika Kft.",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "No aplica (dispositivo medico de diagnostico in vitro)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/bacteriologie-automate-urised-3-pro-77-elektronika-kft"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Reino Unido",
+      "agencia": "MHRA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MHRA EL(26)A/54: Class 2 Medicines Recall de dos lotes de UNIPHYLLIN 200 mg comprimidos de liberacion prolongada de Ennogen IP Ltd.",
+      "producto": "Farmaco",
+      "ifa": "Teofilina monohidrato",
+      "atc": "Sin ATC",
+      "enlace": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-13",
+      "pais": "Suiza",
+      "agencia": "SWISSMEDIC",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "Swissmedic (DHPC): desviaciones relevantes para la seguridad en la informacion para profesionales de Azacitidin Sandoz polvo para suspension inyectable",
+      "producto": "Farmaco",
+      "ifa": "Azacitidina",
+      "atc": "Sin ATC",
+      "enlace": "https://www.swissmedic.ch/en/product-safety/pharmacovigilance/dhpc/dhpc-azacitidin-sandoz-pulver-zur-herstellung-einer-injektionssuspension-azacitidinum.html"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-11",
