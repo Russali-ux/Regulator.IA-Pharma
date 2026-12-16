@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T08:14:23Z",
-  "total": 3299,
+  "generatedAt": "2026-12-16T04:57:34Z",
+  "total": 3318,
   "stats": {
-    "total": 3299,
-    "thisYear": 1851,
+    "total": 3318,
+    "thisYear": 1870,
     "agencies": 28,
     "countries": 30
   },
@@ -38,21 +38,21 @@
     ],
     [
       "2026",
-      1851
+      1870
     ]
   ],
   "agencyChart": [
     [
       "ANSM",
-      591
+      592
     ],
     [
       "BfArM",
-      379
+      382
     ],
     [
       "Health Canada",
-      360
+      361
     ],
     [
       "AEMPS",
@@ -64,26 +64,156 @@
     ],
     [
       "DIGEMID",
-      201
+      205
+    ],
+    [
+      "FDA",
+      163
     ],
     [
       "TGA",
       163
     ],
     [
-      "FDA",
-      162
-    ],
-    [
       "INVIMA",
-      159
+      161
     ],
     [
       "MFDS",
-      151
+      152
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "INVIMA Alerta 424-2026: fallas en el dispositivo de ligadura de un solo uso PolyLoop modelo HX-400U-30 de Olympus",
+      "producto": "Dispositivo Medico",
+      "ifa": "No aplica (dispositivo de ligadura de un solo uso PolyLoop, modelo HX-400U-30)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/dispositivo-de-ligadura"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "INVIMA Alerta 423-2026: la copa acetabular Avantage puede quedar atascada en la platina de impactacion durante su implantacion (Zimmer Biomet)",
+      "producto": "Dispositivo Medico",
+      "ifa": "No aplica (placa de impactacion ortopedica Avantage y sistemas de reemplazo de cadera)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/placa-de-impactacion-ortopedica-avantage"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT Disposicion N° 7788/2026: baja de la habilitacion de P.L. RIVERO Y CIA. S.A. como fabricante de productos medicos y cancelacion de su certificado de Buenas Practicas de Fabricacion",
+      "producto": "Establecimiento",
+      "ifa": "P.L. RIVERO Y CIA. S.A.",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-dispuso-la-baja-de-habilitacion-de-la-firma-pl-rivero-y-cia-sa"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT Disposicion 7921/26: cancelacion preventiva del certificado de transito interjurisdiccional de la firma Pablo Gustavo Martinazzo Cabello",
+      "producto": "Establecimiento",
+      "ifa": "Pablo Gustavo Martinazzo Cabello (CUIT 20-24836849-8, legajo N° 1156)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-cancelo-preventivamente-el-certificado-de-transito-interjurisdiccional-de-la-firma"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANMAT Disposicion N° 7873/26: prohibicion de todos los productos ofrecidos como peptidos, retatrutida y/o tirzepatida que carezcan de autorizacion sanitaria",
+      "producto": "Farmaco",
+      "ifa": "Retatrutida, tirzepatida, tesamorelina, TB500 y GHK-Cu (productos ofrecidos como peptidos sin autorizacion sanitaria)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-identificados-como-peptidos-retatrutida-y-tirzepatida-que-no"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM (rappel R2634451): robinets a 3 voies Becton Dickinson Connecta con prolongador de 16 cm, referencias 394995 y 394997, de Becton Dickinson Switzerland Sarl",
+      "producto": "Dispositivo Medico",
+      "ifa": "No aplica (robinets a 3 voies Becton Dickinson Connecta con prolongador de 16 cm, ref. 394995 y 394997)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/robinets-a-3-voies-becton-dickinson-connecta-avec-tubulure-dextension-de-16-cm-references-394995-et-394997-becton-dickinson-switzerland-sarl"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "BfArM (Rote-Hand-Brief): riesgo de particulas en Bortezomib 2,5 mg/ml solucion inyectable de STADA",
+      "producto": "Farmaco",
+      "ifa": "Bortezomib (Bortezomib 2,5 mg/ml solucion inyectable)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/DE/RHB/2026/rhb-bortezomib.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Canada",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de la guia vascular Spectrum Vascular Guidewire por aglomeracion y desprendimiento del recubrimiento hidrofilico",
+      "producto": "Dispositivo Medico",
+      "ifa": "No aplica (Spectrum Vascular Guidewire, modelos H965457471 y H965457461)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/spectrum-vascular-guidewire"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "EE.UU.",
+      "agencia": "FDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "FDA (Early Alert): Edwards Lifesciences retira del mercado el sistema de exclusion de la orejuela auricular izquierda ECLIPTIS por desplazamiento o desprendimiento del clip",
+      "producto": "Dispositivo Medico",
+      "ifa": "No aplica (ECLIPTIS Left Atrial Appendage Exclusion System, modelos ECS135, ECS140, ECS145 y ECS150)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS (회수·폐기): retiro de los lotes G16303 y G16304 de 시원타조아나잘스프레이 (oximetazolina clorhidrato) de 조아제약(주) por no reflejar en el envase las modificaciones del estandar de fabricacion de medicamentos",
+      "producto": "Farmaco",
+      "ifa": "Oximetazolina clorhidrato (시원타조아나잘스프레이, spray nasal)",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405694"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-14",
@@ -109,6 +239,123 @@
       "ifa": "Teofilina monohidrato",
       "atc": "Sin ATC",
       "enlace": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ALERTA DIGEMID N° 148-2026: comercializacion por red social de los productos BORIVAG PLUS, INMUNOLACTI y LACTIBIO VAG sin registro sanitario",
+      "producto": "Farmaco",
+      "ifa": "Borivag Plus, Inmunolacti, Lactibio Vag (productos farmaceuticos sin registro sanitario)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/alerta-digemid-n148-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ALERTA DIGEMID N° 149-2026: aclaracion de la comercializacion ilegal por redes sociales de ANAVAR (oxandrolona) 10 mg capsula por American Pharma Labs",
+      "producto": "Farmaco",
+      "ifa": "Oxandrolona (ANAVAR 10 mg capsula)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/alerta-digemid-n149-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ALERTA DIGEMID N° 150-2026: productos farmaceuticos falsificados incautados en acciones de control y vigilancia sanitaria en el centro comercial El Hueco (Lima)",
+      "producto": "Farmaco",
+      "ifa": "Dimeticona + pancreatina (Frutenzima Forte), maleato de ergonovina (Ergotrate), tiamina (Aneurine), paracetamol + acido acetilsalicilico + cafeina (Migralivia)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/alerta-digemid-n150-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Peru",
+      "agencia": "DIGEMID",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ALERTA DIGEMID N° 151-2026: retiro del mercado del lote DFG1689A de ROPENEM 500 mg (meropenem) polvo para solucion inyectable por resultado critico de control de calidad",
+      "producto": "Farmaco",
+      "ifa": "Meropenem (ROPENEM 500 mg polvo para solucion inyectable y para perfusion)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.digemid.minsa.gob.pe/webDigemid/alertas-modificaciones/2026/alerta-digemid-n151-2026/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Argentina",
+      "agencia": "ANMAT",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANMAT: inmovilizacion y prohibicion de uso del lote 250125-22 de SOLUCION DEXTROSA AL 5% EN SALINA NORMAL TECSOLPAR por presunto desvio de calidad",
+      "producto": "Farmaco",
+      "ifa": "D-glucosa + cloruro de sodio (SOLUCION DEXTROSA AL 5% EN SALINA NORMAL TECSOLPAR, 5 g/100 ml + 0,85 g/100 ml, solucion parenteral de gran volumen)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.argentina.gob.ar/noticias/inmovilizacion-de-lotes-de-medicamentos-por-presunto-desvio-de-calidad"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre el Air Pressure Therapy System de Xiamen Weiyou Intelligent Technology Co., Ltd (ref. 55104/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "No aplica (Air Pressure Therapy System)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/15/2026/55104-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre el tomografo computarizado CT 3500 de Philips Healthcare (Suzhou) Co., Ltd (ref. 57550/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "No aplica (tomografo computarizado CT 3500)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/17/2026/57550-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Suiza",
+      "agencia": "SWISSMEDIC",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "Swissmedic (DHPC): errores en el apartado Posologia/Administracion y en otros apartados de la informacion para profesionales de Azacitidin Ideogen polvo para suspension inyectable",
+      "producto": "Farmaco",
+      "ifa": "Azacitidina (Azacitidin Ideogen, polvo para suspension inyectable; N° de autorizacion 67966)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.swissmedic.ch/en/product-safety/pharmacovigilance/dhpc/dhpc-azacitidin-ideogen-pulver-zur-herstellung-einer-injektionssuspension-azacitidinum.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-14",
+      "pais": "Suiza",
+      "agencia": "SWISSMEDIC",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "Swissmedic (DHPC): errores en el apartado Posologia/Administracion y en otros apartados de la informacion para profesionales de Azacitidin Accord polvo para suspension inyectable",
+      "producto": "Farmaco",
+      "ifa": "Azacitidina (Azacitidin Accord, polvo para suspension inyectable; N° de autorizacion 66770)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.swissmedic.ch/en/product-safety/pharmacovigilance/dhpc/dhpc-azacitidin-accord-pulver-zur-herstellung-einer-injektionssuspension-azacitidinum.html"
     },
     {
       "y": 2026,
