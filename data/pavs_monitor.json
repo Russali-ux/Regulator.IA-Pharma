@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T15:57:52Z",
-  "total": 4274,
+  "generatedAt": "2026-12-21T20:04:21Z",
+  "total": 4306,
   "stats": {
-    "total": 4274,
-    "thisYear": 2752,
+    "total": 4306,
+    "thisYear": 2784,
     "agencies": 28,
     "countries": 26
   },
@@ -38,25 +38,25 @@
     ],
     [
       "2026",
-      2752
+      2784
     ]
   ],
   "agencyChart": [
     [
       "ANVISA",
-      819
+      820
     ],
     [
       "ANSM",
-      601
+      609
     ],
     [
       "BfArM",
-      396
+      400
     ],
     [
       "Health Canada",
-      368
+      370
     ],
     [
       "DIGEMID",
@@ -64,26 +64,403 @@
     ],
     [
       "AEMPS",
-      275
+      276
     ],
     [
       "MHRA",
-      247
+      248
     ],
     [
       "FDA",
-      164
+      168
     ],
     [
       "TGA",
-      163
+      165
     ],
     [
       "INVIMA",
-      161
+      162
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM (informacion R2636864): lavadora desinfectadora Reawash de Kluge & Fielitz GmbH",
+      "producto": "Dispositivo Medico",
+      "ifa": "Lavadora desinfectadora Reawash",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/laveur-desinfecteur-reawash-kluge-fielitz-gmbh"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM (rappel R2638996): spray nasal Physiologica Spray Hypertonique 100 ml de Gifrer Barbezat",
+      "producto": "Dispositivo Medico",
+      "ifa": "Solucion salina hipertonica (spray nasal Physiologica)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/spray-nasal-physiologica-spray-hypertonique-100-ml-gifrer-barbezat"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM (rappel R2637887): dispositivo de colocacion endoscopica de clips Instinct Plus de Cook Medical",
+      "producto": "Dispositivo Medico",
+      "ifa": "Dispositivo de colocacion endoscopica de clips Instinct Plus",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/dispositif-de-pose-endoscopique-de-clips-instinct-plus-cook-medical"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM (rappel R2637263): sondas laser Fido y Laser Applicator de oftalmologia de Weinert Fiber Optics GmbH",
+      "producto": "Dispositivo Medico",
+      "ifa": "Sondas laser oftalmologicas Fido / Laser Applicator",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/laser-ophtalmologie-sondes-laser-fido-laser-applicator-weinert-fiber-optics-gmbh"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM Rote-Hand-Brief: Piperacillin/Tazobactam Antibiotice 2 g/0,25 g y 4 g/0,5 g polvo para solucion para perfusion - reduccion de la estabilidad tras la reconstitucion y dilucion",
+      "producto": "Farmaco",
+      "ifa": "Piperacilina / tazobactam",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/DE/RHB/2026/rhb-piperacillin-tazobactam.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "EE.UU.",
+      "agencia": "FDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "FDA (Alerta temprana): Philips emite una correccion de las instrucciones de uso de los sistemas de fluoroscopia intervencionista Allura y Azurion",
+      "producto": "Dispositivo Medico",
+      "ifa": "Sistemas de rayos X intervencionistas Allura Xper y Azurion",
+      "atc": "Sin ATC",
+      "enlace": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "EE.UU.",
+      "agencia": "FDA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "FDA (Alerta temprana): Intersurgical retira del mercado los sistemas respiratorios Smoothbore de 22 mm",
+      "producto": "Dispositivo Medico",
+      "ifa": "Sistemas respiratorios Smoothbore de 22 mm",
+      "atc": "Sin ATC",
+      "enlace": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA Alerta N° 425-2026: comercializacion ilegal de Melena de leon, Reishi Ganoderma, Ashwagandha y Psilocibina",
+      "producto": "Farmaco",
+      "ifa": "Melena de leon, Ganoderma Reishi, Ashwagandha y psilocibina",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/melena-de-leon-reishi-ganoderma-ashwagandha-y-psilocibina"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Austria",
+      "agencia": "BASG",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "BASG: retiro de lotes de Scottopect Gelee por finalizacion del programa de estabilidad en curso",
+      "producto": "Farmaco",
+      "ifa": "Scottopect (gelatina oral)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.basg.gv.at/marktbeobachtung/amtliche-nachrichten/detail/scottopect-gelee"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "AEMPS Nota Informativa PS, 53/2026: cese de comercializacion y retirada del mercado de determinados lotes de pruebas rapidas de uso profesional Multidrog para la deteccion de drogas en saliva",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Pruebas rapidas Multidrog test marihuana (THC), test cocaina y test multidroga",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/la-aemps-informa-del-cese-de-comercializacion-y-retirada-del-mercado-de-determinados-lotes-de-pruebas-rapidas-de-uso-profesional-multidrog-para-la-deteccion-de-drogas-en-saliva/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Suecia",
+      "agencia": "LAKEMEDELSVERKET",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Lakemedelsverket: no administrar Bortezomib STADA 2,5 mg/ml solucion inyectable por via intravenosa",
+      "producto": "Farmaco",
+      "ifa": "Bortezomib",
+      "atc": "Sin ATC",
+      "enlace": "https://www.lakemedelsverket.se/sv/nyheter/administrera-inte-bortezomib-stada-25-mgml-injektionsvatska-intravenost"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Suecia",
+      "agencia": "LAKEMEDELSVERKET",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "Lakemedelsverket (DHPC): Mounjaro (tirzepatida) - medidas anticonceptivas actualizadas para mujeres que utilizan anticonceptivos orales",
+      "producto": "Farmaco",
+      "ifa": "Tirzepatida",
+      "atc": "A10BX16 — TIRZEPATIDA",
+      "enlace": "https://www.lakemedelsverket.se/sv/nyheter/mounjaro-tirzepatid-uppdaterade-preventivmedelsatgarder-for-kvinnor-som-anvander-orala-p-piller"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-21",
+      "pais": "Noruega",
+      "agencia": "NORUEGA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "DMP Noruega: retiro de un lote de Benerva 300 mg comprimidos por contener blisteres de otro medicamento",
+      "producto": "Farmaco",
+      "ifa": "Tiamina (Benerva 300 mg)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.dmp.no/nyheter/benerva-300-mg-tabletter-tilbakekalles"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM (informacion R2638276): software de telemonitorizacion medica MHlink de MHcomm",
+      "producto": "Dispositivo Medico",
+      "ifa": "Software de telemonitorizacion medica MHlink",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/logiciel-de-telesurveillance-medicale-mhlink-mhcomm"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM (informacion R2635862): PACS McKesson Radiology y Change Healthcare Radiology Solutions",
+      "producto": "Dispositivo Medico",
+      "ifa": "PACS McKesson Radiology / Change Healthcare Radiology Solutions",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/pacs-mckesson-radiology-change-healthcare-radiology-solutions-change-healthcare-canada-company"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM (rappel R2631871): reactivo de bioquimica Biosen Glucose/Lactate hemolyzing solution de EKF-diagnostic",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Solucion hemolizante Biosen Glucose/Lactate",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-biosen-glucose-lactate-hemolyzing-solution-ekf-diagnostic"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM (informacion R2613620): llaves de tres vias BD Connecta de BD Switzerland (Becton Dickinson)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Llaves de paso de tres vias BD Connecta",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/robinet-a-3-voies-robinets-darret-bd-connecta-bd-switzerland-becton-dickinson"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Discovery NM 530c, MyoSPECT y MyoSPECT ES de GE Medical Systems Israel, Functional Imaging (ref. 58882/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Discovery NM 530c / MyoSPECT / MyoSPECT ES",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/17/2026/58882-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre WATCHMAN FLX Left Atrial Closure Device with Delivery System de Boston Scientific Corporation Marlborough (ref. 58625/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "WATCHMAN FLX Left Atrial Closure Device with Delivery System",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/11/2026/58625-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre el software NeuroWorks/SleepWorks 10.0.0 (INTL) de Natus Medical Incorporated DBA Excel-Tech Ltd. (XLTEK) (ref. 53449/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Software NeuroWorks / SleepWorks 10.0.0 (INTL)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/09/2026/53449-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Canadá",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de todos los lotes de TheraTears Lubricant Eye Drops por riesgo de contaminacion microbiana",
+      "producto": "Farmaco",
+      "ifa": "Lagrimas artificiales (TheraTears Lubricant Eye Drops), DIN 02248854",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/theratears-lubricant-eye-drops-recalled-due-risk-infection"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "EE.UU.",
+      "agencia": "FDA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "FDA (Alerta temprana): B. Braun Medical retira del mercado lineas de sangre de bajo volumen B3 para hemodialisis",
+      "producto": "Dispositivo Medico",
+      "ifa": "Lineas de sangre de hemodialisis de bajo volumen B3-4630M4705 y B3-3632M3705",
+      "atc": "Sin ATC",
+      "enlace": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "EE.UU.",
+      "agencia": "FDA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "FDA: React Health actualiza las instrucciones de uso y los procedimientos de inspeccion de los ventiladores VOCSN",
+      "producto": "Dispositivo Medico",
+      "ifa": "Ventiladores VOCSN",
+      "atc": "Sin ATC",
+      "enlace": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Reino Unido",
+      "agencia": "MHRA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MHRA NatPSA/2026/008/MHRA: National Patient Safety Alert - Class 1 Medicines Recall de dos lotes de UNIPHYLLIN 200 mg comprimidos de liberacion prolongada de Ennogen IP Ltd",
+      "producto": "Farmaco",
+      "ifa": "Teofilina (Uniphyllin Continus 200 mg)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: retiro voluntario de 드림아이트래블액 (polihexametileno biguanida clorhidrato 20%) de 주식회사 케이앤제이씨",
+      "producto": "Dispositivo Medico",
+      "ifa": "Polihexametileno biguanida clorhidrato (solucion para el cuidado de lentes de contacto)",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405959"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: retiro voluntario de 유렌즈드롭액 (polihexametileno biguanida clorhidrato 20%) de 주식회사 케이앤제이씨",
+      "producto": "Dispositivo Medico",
+      "ifa": "Polihexametileno biguanida clorhidrato (solucion para el cuidado de lentes de contacto)",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310669"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: retiro de la mascarilla 좋은날황사방역마스크(KF94) de 대풍테크 por no conformidad de calidad",
+      "producto": "Dispositivo Medico",
+      "ifa": "Mascarilla sanitaria KF94",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201793"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Australia",
+      "agencia": "TGA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "TGA: los peptidos no aprobados de la marca Weight Loss Chems Australia (WLC) no contienen lo declarado en su etiqueta",
+      "producto": "Farmaco",
+      "ifa": "Peptidos no aprobados (TB-500, PAL GHK, GHK-Cu, retatrutida)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/tga-testing-finds-unapproved-peptides-do-not-contain-what-their-labels-claim-0"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-18",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANVISA Alerta 5416 (Tecnovigilancia): Gold Analisa Diagnostica Ltda - Creatinina",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Kit de reactivos para la determinacion de creatinina",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5600"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-17",
@@ -840,6 +1217,19 @@
     },
     {
       "y": 2026,
+      "fecha": "2026-12-15",
+      "pais": "Australia",
+      "agencia": "TGA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "TGA y Ahpra advierten de los riesgos para la salud de las infusiones intravenosas de \"bienestar\"",
+      "producto": "Farmaco",
+      "ifa": "Infusiones intravenosas preparadas por formulacion magistral (glutation y vitaminas)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/national-regulators-warn-health-risks-iv-wellness-infusions"
+    },
+    {
+      "y": 2026,
       "fecha": "2026-12-14",
       "pais": "Francia",
       "agencia": "ANSM",
@@ -1360,6 +1750,19 @@
     },
     {
       "y": 2026,
+      "fecha": "2026-12-10",
+      "pais": "Canadá",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: correccion en campo de las bombas de balon intraaortico Arrow AC3 Optimus IABP de Teleflex",
+      "producto": "Dispositivo Medico",
+      "ifa": "Bomba de balon intraaortico Arrow AC3 Optimus (IAP-0700)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/ac3-optimus-iabp"
+    },
+    {
+      "y": 2026,
       "fecha": "2026-12-09",
       "pais": "Francia",
       "agencia": "ANSM",
@@ -1539,6 +1942,19 @@
       "ifa": "Aripiprazol (Aripiprazol Spirig HC 5 mg, comprimidos; N° de autorizacion 65456)",
       "atc": "Sin ATC",
       "enlace": "https://www.swissmedic.ch/en/product-safety/pharmacovigilance/dhpc/dhpc-aripiprazol-spirig-hc-5-mg.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-09",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: retiro de 맘스덤네오드레싱 (aposito adhesivo esteril de un solo uso) de (주)네오메디제약",
+      "producto": "Dispositivo Medico",
+      "ifa": "Aposito adhesivo esteril de un solo uso",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105029"
     },
     {
       "y": 2026,
