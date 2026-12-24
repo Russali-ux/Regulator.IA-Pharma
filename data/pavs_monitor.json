@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T17:44:15Z",
-  "total": 4347,
+  "generatedAt": "2026-12-24T17:33:09Z",
+  "total": 4365,
   "stats": {
-    "total": 4347,
-    "thisYear": 2825,
+    "total": 4365,
+    "thisYear": 2843,
     "agencies": 28,
     "countries": 26
   },
@@ -38,25 +38,25 @@
     ],
     [
       "2026",
-      2825
+      2843
     ]
   ],
   "agencyChart": [
     [
       "ANVISA",
-      824
+      825
     ],
     [
       "ANSM",
-      617
+      620
     ],
     [
       "BfArM",
-      405
+      411
     ],
     [
       "Health Canada",
-      373
+      377
     ],
     [
       "DIGEMID",
@@ -75,15 +75,54 @@
       169
     ],
     [
-      "TGA",
-      165
+      "MFDS",
+      166
     ],
     [
-      "MFDS",
-      162
+      "TGA",
+      165
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: Retiro y destruccion de los lotes A2401140101 y A2601140101 de 나눔곡기생 (곡기생) de 나눔제약주식회사 por no conformidad de caracteres organolepticos",
+      "producto": "Farmaco",
+      "ifa": "나눔곡기생 (곡기생 / Viscum album, 한약재)",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502016"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: Retiro y destruccion del lote K2403800101 de 나눔매괴화 (매괴화) de 나눔제약주식회사 por no conformidad de caracteres organolepticos",
+      "producto": "Farmaco",
+      "ifa": "나눔매괴화 (매괴화 / flor de Rosa rugosa, 한약재)",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905181"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: Retiro y destruccion del lote wh-Ulm-250717 de 월드유백피 (유백피) de 주식회사 월드허브 por no conformidad de caracteres organolepticos",
+      "producto": "Farmaco",
+      "ifa": "월드유백피 (유백피 / corteza interna de Ulmus, 한약재)",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200406872"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-23",
@@ -187,6 +226,188 @@
       "ifa": "No aplica (Blossity Whitening Spray)",
       "atc": "Sin ATC",
       "enlace": "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/13959627"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: Rappel de los lotes H2600503 y H2600506 de Zolsketil Pegylated Liposomal 2 mg/mL, dispersion a diluir para perfusion, de Accord Healthcare France SAS (MED26/B025)",
+      "producto": "Farmaco",
+      "ifa": "Doxorrubicina clorhidrato liposomal pegilado",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/zolsketil-pegylated-liposomal-2-mg-ml-dispersion-a-diluer-pour-perfusion-laboratoire-accord-healthcare-france-sas"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: Rappel de los lotes M009 y M010 de Fludrocortisone Acetlab 50 microgramos, comprimido ranurado, de Mitem Pharma",
+      "producto": "Farmaco",
+      "ifa": "Fludrocortisona acetato",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/fludrocortisone-acetlab-50-microgrammes-comprime-secable-laboratoire-mitem-pharma"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: Informacion de seguridad sobre el electrodo de profundidad para EEG Microdeep Depth Electrode de Dixi Medical (R2639773)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Microdeep Depth Electrode (electrodo de profundidad para electroencefalografia)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/eeg-electrode-microdeep-depth-electrode-dixi-medical"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre MasterScreen PFT, MasterScreen Body, MasterScreen Body/Diff, MasterScreen Body/Diff(RT), MasterScreen Diff (RT), MasterScreen Body (wheelchair), Option APS, Option IOS de Jaeger Medical GmbH (ref. 55913/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "MasterScreen PFT, MasterScreen Body, MasterScreen Body/Diff, MasterScreen Body/Diff(RT), MasterScreen Diff (RT), MasterScreen Body (wheelchair), Option APS, Option IOS",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/10/2026/55913-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre AESCULAP Detachable rongeurs de Aesculap AG (ref. 59787/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "AESCULAP Detachable rongeurs",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/06/2026/59787-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Gamma4/T2 Alpha System de Stryker GmbH (ref. 56619/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Gamma4/T2 Alpha System",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/06/2026/56619-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre HemoSphere Stream Module de Varad Raghuwanshi (ref. 57934/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "HemoSphere Stream Module",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/10/2026/57934-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre SURCAM dental abutments and accessories, supplied no.-sterile (IFU-7.5.5.00.05) de Surcam Medical Devices & Developments Ltd. (ref. 58416/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "SURCAM dental abutments and accessories, supplied no.-sterile (IFU-7.5.5.00.05)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/03/2026/58416-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Alemania",
+      "agencia": "BfArM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "BfArM: Informacion urgente de seguridad sobre Heka UnicLine S de Heka Dental A/S (ref. 59462/26)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Heka UnicLine S",
+      "atc": "Sin ATC",
+      "enlace": "https://www.bfarm.de/SharedDocs/Kundeninfos/DE/03/2026/59462-26_kundeninfo_de.html"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Canadá",
+      "agencia": "Health Canada",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "Health Canada advierte sobre medicamentos inyectables no autorizados y contaminados incautados a TGM Pure Peptides",
+      "producto": "Farmaco",
+      "ifa": "Semax, tirzepatida, retatrutida y otros peptidos inyectables y farmacos no peptidicos no autorizados",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/health-canada-warns-about-contaminated-unauthorized-injectable-drugs-seized-tgm-pure"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Canadá",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: Retiro del dispositivo de clipado endoscopico Instinct Plus (INSC-P-7-230-S)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Instinct Plus Endoscopic Clipping Device",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/instinctr-plus-endoscopic-clipping-device-0"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Canadá",
+      "agencia": "Health Canada",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "Health Canada: Retiro de las bombas de infusion intravenosa de precision Plum Solo y Plum Duo por anomalias de software",
+      "producto": "Dispositivo Medico",
+      "ifa": "Plum Solo Precision IV Pump; Plum Duo Precision IV Pump",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/plum-solotm-and-plum-duotm-precision-iv-pump"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Canadá",
+      "agencia": "Health Canada",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "Health Canada: Retiro del ventilador HAMILTON-C6 por comportamientos de software en las versiones 2.0.0 y 2.0.1",
+      "producto": "Dispositivo Medico",
+      "ifa": "Ventilador HAMILTON-C6 (modelo 160021)",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/hamilton-c6-ventilator"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Corea del Sur",
+      "agencia": "MFDS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "MFDS: Retiro y destruccion del lote CK24-C111-2-362 de 씨케이곡기생 (곡기생) de 씨케이(주) por no conformidad de calidad en el aspecto",
+      "producto": "Farmaco",
+      "ifa": "씨케이곡기생 (곡기생 / Viscum album, 한약재)",
+      "atc": "Sin ATC",
+      "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701580"
     },
     {
       "y": 2026,
@@ -473,6 +694,19 @@
       "ifa": "Implante dental Due Cone Maestro Superiore 3,5x09",
       "atc": "Sin ATC",
       "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5601"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-22",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANVISA Productos Irregulares: prohibición - NEEDS REPELENTE DE INSETOS COM ICARIDINA GEL KIDS y 5 productos más (HENLAU QUIMICA LTDA)",
+      "producto": "Cosmetico",
+      "ifa": "NEEDS REPELENTE DE INSETOS COM ICARIDINA GEL KIDS; NEEDS REPELENTE DE INSETOS COM ICARIDINA SPRAY KIDS; PROTETOR SOLAR FPS 30 WURTH; REPELENTE GEL BABY AMORÁVEL; SUNLAU FPS 30 LOÇÃO DE PROTEÇÃO SOLAR UVA/UVB COM VITAMINA E; SUNLAU SPRAY REPELENTE DEET (HENLAU QUIMICA LTDA)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/dossie/25351220128202686/"
     },
     {
       "y": 2026,
