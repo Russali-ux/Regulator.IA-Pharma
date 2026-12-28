@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T17:17:03Z",
-  "total": 4365,
+  "generatedAt": "2026-12-28T21:21:31Z",
+  "total": 4394,
   "stats": {
-    "total": 4365,
-    "thisYear": 2843,
+    "total": 4394,
+    "thisYear": 2872,
     "agencies": 28,
     "countries": 26
   },
@@ -38,17 +38,17 @@
     ],
     [
       "2026",
-      2843
+      2872
     ]
   ],
   "agencyChart": [
     [
       "ANVISA",
-      825
+      841
     ],
     [
       "ANSM",
-      620
+      623
     ],
     [
       "BfArM",
@@ -56,7 +56,7 @@
     ],
     [
       "Health Canada",
-      377
+      379
     ],
     [
       "DIGEMID",
@@ -64,7 +64,7 @@
     ],
     [
       "AEMPS",
-      277
+      279
     ],
     [
       "MHRA",
@@ -75,15 +75,80 @@
       169
     ],
     [
-      "MFDS",
-      166
+      "INVIMA",
+      168
     ],
     [
-      "TGA",
-      165
+      "MFDS",
+      166
     ]
   ],
   "data": [
+    {
+      "y": 2026,
+      "fecha": "2026-12-28",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANSM: rappel de los conectores de la gama Saxxo (raquis) de Orthopaedic & Spine Development",
+      "producto": "Dispositivo Medico",
+      "ifa": "Conectores de la gama Saxxo (raquis)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/connecteurs-de-la-gamme-saxxo-rachis-orthopaedic-spine-development"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-28",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion sobre el reactivo de inmunologia QType de CareDx",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Reactivo QType (inmunologia)",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/immunologie-reactif-qtype-caredx"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-28",
+      "pais": "Francia",
+      "agencia": "ANSM",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANSM: informacion sobre las mesas de operaciones TruSystem 7000 y TruSystem 7500 de Baxter Medical Systems",
+      "producto": "Dispositivo Medico",
+      "ifa": "Mesas de operaciones TruSystem 7000 y TruSystem 7500",
+      "atc": "Sin ATC",
+      "enlace": "https://ansm.sante.fr/informations-de-securite/table-doperation-trusystem-7000-et-trusystem-7500-baxter-medical-system-gmbh"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-28",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "AEMPS Nota Informativa PS, 55/2026: retirada del lote HPM202501 de la grua electrica Mobiclinic Fortuna Basic por riesgo de vuelco",
+      "producto": "Dispositivo Medico",
+      "ifa": "Grua electrica Mobiclinic Fortuna Basic, UDI-DI 06973852599982, ref. QA-00561/04 (HY101-01B), lote HPM202501",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-retirada-de-un-lote-de-la-grua-mobiclinic-fortuna-basic-por-riesgo-de-vuelco/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-28",
+      "pais": "España",
+      "agencia": "AEMPS",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "AEMPS Nota Informativa ICM (MI), 07/2026: cese de comercializacion y retirada del mercado de Viltalfer por contener tadalafilo y sildenafilo no declarados",
+      "producto": "Farmaco",
+      "ifa": "Viltalfer (contiene tadalafilo y sildenafilo no declarados en el etiquetado)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.aemps.gob.es/informa/la-aemps-retira-el-producto-viltalfer-por-contener-tadalafilo-y-sildenafilo-y-no-declararlo/"
+    },
     {
       "y": 2026,
       "fecha": "2026-12-24",
@@ -122,6 +187,188 @@
       "ifa": "월드유백피 (유백피 / corteza interna de Ulmus, 한약재)",
       "atc": "Sin ATC",
       "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200406872"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANVISA Alerta 5426 (Tecnovigilancia): Beckman Coulter do Brasil - Familia de Instrumentos DxC 500 AU",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "DxC 500 AU con modulo ISE",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5610"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANVISA Alerta 5427 (Tecnovigilancia): Philips Medical Systems - Azurion y Allura Xper",
+      "producto": "Dispositivo Medico",
+      "ifa": "Azurion (10216710345); Equipamento para Angiografia Allura Xper (10216710153)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5611"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANVISA Alerta 5428 (Tecnovigilancia): Philips Medical Systems - Azurion y Allura Xper (funcion Roadmap)",
+      "producto": "Dispositivo Medico",
+      "ifa": "Azurion (10216710345); Equipamento para Angiografia Allura Xper (10216710153)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5612"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANVISA Alerta 5429 (Tecnovigilancia): Shimadzu do Brasil - Aparelho de Raios X RADspeed Pro",
+      "producto": "Dispositivo Medico",
+      "ifa": "Aparelho de Raios X RADspeed Pro SR5, numero de serie MQ92800G1006",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5613"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Canadá",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro del lote N106634185 de Nitrogen NF por haberse liberado al mercado sin los ensayos adecuados",
+      "producto": "Farmaco",
+      "ifa": "Nitrogeno 99 % (Nitrogen NF), DIN 02014394, lote N106634185",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/nitrogen-nf-affected-lot-was-released-market-without-adequate-testing"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Canadá",
+      "agencia": "Health Canada",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "Health Canada: retiro de un lote de Rhinorinse de Rhinoclear por contaminacion bacteriana con Burkholderia cepacia",
+      "producto": "Farmaco",
+      "ifa": "Rhinorinse (solucion de lavado nasal) de Rhinoclear Nasal Care Solutions Inc., bolsa de 1,5 L, NPN 80081873, lote LAC000000573",
+      "atc": "Sin ATC",
+      "enlace": "https://recalls-rappels.canada.ca/en/alert-recall/rhinorinse-rhinoclear-one-lot-recalled-due-bacterial-contamination"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA Alerta 426-2026: producto fitoterapeutico fraudulento COLON IRRITABLE",
+      "producto": "Farmaco",
+      "ifa": "COLON IRRITABLE (gotas orales), presentado como producto natural de presunto origen aleman del establecimiento Juventu’s",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/producto-fitoterapeutico-fraudulento-colon-irritable"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA Alerta 427-2026: producto fraudulento jarabe Zarzaparilla",
+      "producto": "Farmaco",
+      "ifa": "Jarabe Zarzaparilla",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/producto-fraudulento-jarabe-zarzaparilla"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA Alerta 428-2026: KARIK By KOKETE Protector Solar Mineral Tratamiento Despigmentante",
+      "producto": "Cosmetico",
+      "ifa": "KARIK By KOKETE Protector Solar Mineral Tratamiento Despigmentante",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/karik-by-kokete-protector-solar-mineral-tratamiento-despigmentante"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA Alerta 429-2026: TERBIFIN (terbinafina) 8% en spray",
+      "producto": "Farmaco",
+      "ifa": "TERBIFIN (terbinafina) 8% advance foot & nail spray",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/terbifin-terbinafina-8-en-spray"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA Alerta 430-2026: CR7 + CREATINE MONOHIDRATE de la marca VITALBOOSTT",
+      "producto": "Farmaco",
+      "ifa": "CR7 + CREATINE MONOHIDRATE (marca VITALBOOSTT)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/cr7-creatine-monohidrate"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Colombia",
+      "agencia": "INVIMA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "INVIMA Alerta 432-2026: comercializacion fraudulenta de gotas y capsulas de drenaje linfatico marcas LINFOVIT y LYMPHORIA",
+      "producto": "Farmaco",
+      "ifa": "Drenaje linfatico en gotas y capsulas marca LINFOVIT (RSA-1974-2026) y drenaje linfatico en gotas marca LYMPHORIA (NSA-3204-2026)",
+      "atc": "Sin ATC",
+      "enlace": "https://www.invima.gov.co/alertas-sanitarias/comercializacion-fraudulenta-de-gotas-y-capsulas-de-drenaje-linfatico-con-marcas-linfovit-y-lymphoria"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANVISA Productos Irregulares: retiro del mercado y suspensión - ESMALTE KI-BELEZA (BONATTO INDUSTRIA E COMERCIO DE COSMETICOS LTDA)",
+      "producto": "Cosmetico",
+      "ifa": "ESMALTE KI-BELEZA (BONATTO INDUSTRIA E COMERCIO DE COSMETICOS LTDA)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/dossie/25351216741202607/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-24",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANVISA Productos Irregulares: retiro del mercado y prohibición - LEAVE-IN - GLOW DAY - NUANCE (SECULO INDUSTRIA DE COSMETICOS LTDA)",
+      "producto": "Cosmetico",
+      "ifa": "LEAVE-IN - GLOW DAY - NUANCE (SECULO INDUSTRIA DE COSMETICOS LTDA)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/dossie/25351218348202640/"
     },
     {
       "y": 2026,
@@ -408,6 +655,136 @@
       "ifa": "씨케이곡기생 (곡기생 / Viscum album, 한약재)",
       "atc": "Sin ATC",
       "enlace": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701580"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANVISA Alerta 5421 (Tecnovigilancia): Agilent Technologies Brasil - Corante Dako",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Corante Dako (corantes citologicos), lotes de AR17911-2, AR17911-5 y AR18211-2",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5605"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANVISA Alerta 5422 (Tecnovigilancia): Fleximed - Ventilador Pulmonar Hamilton-C6",
+      "producto": "Dispositivo Medico",
+      "ifa": "Ventilador Pulmonar Hamilton-C6 (modulo de turbina/blower revision 00 o 01)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5606"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "calidad",
+      "tipoLabel": "Calidad",
+      "titulo": "ANVISA Alerta 5423 (Tecnovigilancia): Medicone Projetos e Solucoes - Implante Testicular Medicone",
+      "producto": "Dispositivo Medico",
+      "ifa": "Implante Testicular Medicone Medio, REF 94193, lote 26.08.137939",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5607"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANVISA Alerta 5424 (Tecnovigilancia): Beckman Coulter do Brasil - Access Intact PTH (iPTH)",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "Access Intact PTH (iPTH) - hormona paratiroidea intacta",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5608"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "seguridad",
+      "tipoLabel": "Seguridad",
+      "titulo": "ANVISA Alerta 5425 (Tecnovigilancia): Beckman Coulter do Brasil - autoSCAN-4 y MicroScan WalkAway",
+      "producto": "Dispositivo Medico de diagnostico in vitro",
+      "ifa": "autoSCAN-4 Leitor Automatizado de Paineis Microbiologicos; MicroScan WalkAway-96 Plus",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/alertas-sanitarios/5609"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANVISA Productos Irregulares: incautación y prohibición - TODOS OS PROTETORES SOLARES DA MARCA EELHOE SUN CREAM (empresa no identificada)",
+      "producto": "Cosmetico",
+      "ifa": "TODOS OS PROTETORES SOLARES DA MARCA EELHOE SUN CREAM (empresa no identificada)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/dossie/25351215885202638/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANVISA Productos Irregulares: retiro del mercado y prohibición - X.PROF. 110 GEL X-ADN (JPG - PRODUTOS FUNCIONAIS E NUTRICIONAIS LTDA)",
+      "producto": "Cosmetico",
+      "ifa": "X.PROF. 110 GEL X-ADN (JPG - PRODUTOS FUNCIONAIS E NUTRICIONAIS LTDA)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/dossie/25351217586202638/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANVISA Productos Irregulares: incautación y prohibición - DR. MEDCELL PEEL SHOT (empresa no identificada)",
+      "producto": "Cosmetico",
+      "ifa": "DR. MEDCELL PEEL SHOT (empresa no identificada)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/dossie/25351215877202691/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANVISA Productos Irregulares: retiro del mercado y prohibición - X.PROF. 110 GEL X-ADN (EASY HOST BRASIL - IMPORTACAO E DISTRIBUICAO DE PRODUTOS MEDICOS LTDA)",
+      "producto": "Cosmetico",
+      "ifa": "X.PROF. 110 GEL X-ADN (EASY HOST BRASIL - IMPORTACAO E DISTRIBUICAO DE PRODUTOS MEDICOS LTDA)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/dossie/25351217603202637/"
+    },
+    {
+      "y": 2026,
+      "fecha": "2026-12-23",
+      "pais": "Brasil",
+      "agencia": "ANVISA",
+      "tipo": "falsificacion",
+      "tipoLabel": "Falsificacion",
+      "titulo": "ANVISA Productos Irregulares: incautación y prohibición - DI NENO PROFESSIONAL / MEU CHEIRINHO KIDS y 1 producto más (empresa no identificada)",
+      "producto": "Cosmetico",
+      "ifa": "DI NENO PROFESSIONAL / MEU CHEIRINHO KIDS; DOM MEU CHEIRINHO KIDS (empresa no identificada)",
+      "atc": "Sin ATC",
+      "enlace": "https://consultas.anvisa.gov.br/#/dossie/25351217716202632/"
     },
     {
       "y": 2026,
